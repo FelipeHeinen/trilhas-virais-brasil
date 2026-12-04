@@ -1,17 +1,57 @@
 {
-  "scraped_at": "2026-12-04T07:10:26.520274+00:00",
+  "scraped_at": "2026-12-04T19:09:41.368437+00:00",
   "sections": [
     {
       "key": "tiktok_formats",
       "label": "Formatos de vídeo em alta no TikTok",
       "items": [
         {
+          "title": "TikTok mostra o que mais fez sucesso em 2026; confira rankings do Brasil e do mundo",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYmg1N0ltRU1mdGE4SHF6WjFPRHBldmxSRmw3TktzYTBVaERFcnk0Ti1VS0gzbS01SWItRHFlQ2wtTjhEN0c1eDk1bVQ5RWJweTUxcl94S3Y0bFhGOWZpQmlQWmNHVGRWenJCQ2QydXFQRk93bkVCanRhTGN4RmpfdlVhRdIBkgFBVV95cUxNY2tGZEd1bTlPYWZJbEdUbEQzN0tvLVJ2cWRuWG9mNDRpcWtJamtpVjNraUphMHhJX3dUN2JnSERwVGlyZFpZeDhBX2Fsa0NScVIybjg5MHo3VGFSNU51eEhhXzdPR09CNjFHRTFoS3VnMk00YWNlR3BERmhoNUtvZFlMaTl0YTJESGNoN3hITXR4QQ?oc=5",
+          "source": "G1",
+          "thumbnail": "",
+          "meta": "1h ago"
+        },
+        {
+          "title": "Copa do Mundo e Arsenal entre os destaques de 2026 no app",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZnlfQkhock0zQlRtUi1jb0ROVWJxdTlDeDNCUUJrcTFzVGlLMDJfYU54NkN6TkFzYkpuM3NzM09EZDVZUWNYTTVMNTVxRnYtUDdBcVhmY2IwemZKSnBidC1Wc3pVYkF2ZGp3X2F4UE91VTNaUTJnRVJiLUJfdnVKMG1YQQ?oc=5",
+          "source": "SpaceMoney",
+          "thumbnail": "",
+          "meta": "3h ago"
+        },
+        {
+          "title": "Six Seven, Haaland, GTA 6 e mais: TikTok revela retrospectiva de temas que bombaram em 2026",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRW5HUTF1Smx4VU9aZzFBZVBKUmRNTlF4eERmRzdkM3BrVFpmUzJkYy0zbEMwbXB0U2FZVTN5MzFOdGw2SzFXejNsVWwxS2RTOTRvclZrUmpoQV8tWTFxNzVrTUVXVDJ5YVlReTJhRFJxNjB0TzAxakkzUzhIb094VEprd2U5ZXhLdU9LNHpSaDhwaWJGRHhWek5GaGczTFNJOEVlb1VZcF9aUzNSa2NiUkRwaEU3LVVCeUlFcUVZTnljT3Yxbi1OYjFKbG5qb1Fy0gHWAUFVX3lxTE42TW5ETjFMS1lXSTY3MzY3YWZXSUdGbXMzTmk5LVFLWmVndzdhVWNYaHJRQnhCVDlKOVh2SnVsVjRxQWdlY3RENkxudV9ySS1GYWxxRUR6MmNiYjRKdlp5WG44TkNVTVBfcUlDNUtobzZlY1QwUUtyTFBzWUhLRDN2NWw2UkZZR0JFTFZwZ3JOZGVVeDRWMHRTNThtb09mSVFMa3ZaVTVSSUo1SUxMV3VWaHpaYXliN3ZCaEE5NW9kU1JwOW1LNHFjYWVRckdEcV9MR2RYc0E?oc=5",
+          "source": "Estadão",
+          "thumbnail": "",
+          "meta": "4h ago"
+        },
+        {
+          "title": "AHOF",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9adTJieEd4eG1UOTFGRXM3VDYzVG1iaENxXzhsZmEtOVVnVW5HelFsc1FUNEg1a2J3NU9z?oc=5",
+          "source": "Howl.Link",
+          "thumbnail": "",
+          "meta": "5h ago"
+        },
+        {
+          "title": "Previsão de preço da Dogecoin (DOGE) 2026 2027 2028 - 2040",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcG82Mi1KOUkzZ3ROemplLTVYZjVjTFpkQlVwR0IzeVMtNlNxeVoyQ2xFbkltRHJEemJ2MjVtQ2l5QnhqUGZ2SmRZS0ZSWXBMamwzWnZTU0tleG02dGhtdEpjd0RqY0UwSFpRSU15ZlBHRVJnS2tRUGJnUWhvdk85RVp2VEMyUUZROHFpYTltZlgzMTFtQ1h1TDV0VlRmY3c?oc=5",
+          "source": "Changelly",
+          "thumbnail": "",
+          "meta": "11h ago"
+        },
+        {
           "title": "Spotify Wrapped 2026: Top K‑Pop Artists, Songs e Albums",
           "subtitle": "",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNb2pjb3pfbF9RS1piVTh1ZWtmWDhyTmlab0wxaVAxSm5OdGtuYW5BLVJROUtwbmw0YnhFVU93SHBhQW1iWjY2MVZKQjBJRFMydU5WOEE4c2E3aTZyakZKOXdweUpKR0w3Qlhic01UaHhCT3dBbU5CeUt2OHU5ZF9vNU9sams?oc=5",
           "source": "culpadolag.com.br",
           "thumbnail": "",
-          "meta": "just now"
+          "meta": "12h ago"
         },
         {
           "title": "TikTok · lemon| shaunalee lovechild",
@@ -19,7 +59,7 @@
           "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFAwM3VHd29HWk81WTB5ek9lY2l3bnAwQlJ6cWdDQUEweFJmQXhXUUtQYV9adUVQazNlUWxV?oc=5",
           "source": "Howl.Link",
           "thumbnail": "",
-          "meta": "1h ago"
+          "meta": "13h ago"
         },
         {
           "title": "Trend Awards reconhece os destaques do ano de 2026",
@@ -27,7 +67,7 @@
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdzRHX2tqcDE0SC1xRVhGVnp5OWJVR095YU1Yc3p4NDlJc2FZaVNzZVNxYmpiWTJjVHRFWngyb3BkYTJoaWhZQ3JNZU02QS1HMnJTRDBmTGVfZ0FhclMxMUFoc2dJZEZOV08wY1RjUHhPbTl2R2lLeWkwUjZvVkVLV2IyekRFTUVkNjZJVXg4aVJVdjYzUGc?oc=5",
           "source": "A Crítica",
           "thumbnail": "",
-          "meta": "8h ago"
+          "meta": "20h ago"
         },
         {
           "title": "FINNEAS viraliza com versão romântica de “My Moon My Man” no TikTok",
@@ -35,7 +75,7 @@
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcWNTUHE1Z0pqLWZDREJNU050VURBNWdyQkdkcGNOVmkxWHVkWFZnejJzaDluZkdNbXZFNGZ1M3JEODA0cXYwQ0x3Q3JzNkFXUjNnQzd4bzBFV1JpdXctTEo3UzFHbDB2aWF3eV9jRVppcVZDTHJnV3pmdFdIVVRlRVZQT0M2R2xYazRiMHZNa1oxc2dEQktB?oc=5",
           "source": "Hashtag Pop",
           "thumbnail": "",
-          "meta": "9h ago"
+          "meta": "21h ago"
         },
         {
           "title": "FINNEAS, irmão de Billie Eilish, viraliza com versão romântica de “My Moon My Man”",
@@ -43,7 +83,7 @@
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9KX3hhcjJlOGVsZjkwLUhRU3J4YTFKR1BDazRwM1h2YUEtdFc4QkhadjNtNGhsTFJ4Zk9fSU8wZ1JHNFFvQl9JbE9TRTk3dE9WMTJLdHVSOFAxTFJmU3JmTUJ2MFpCaXVOQzlPbF9WU1NrUW8?oc=5",
           "source": "Mix FM",
           "thumbnail": "",
-          "meta": "9h ago"
+          "meta": "21h ago"
         },
         {
           "title": "Exolyt – Plataforma de análise do TikTok, escuta social e monitoramento de tendências",
@@ -51,7 +91,7 @@
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbXdsdFlEYmtWeEFUb0xHSXZidmxIMHlkUndwZXhHU0d2bzhWYXN3YW5vRXJDRUtoSkk4WmhSN3V5a1ZQYU1FTjFjZnZFVHlsVk12aHU0RVNWdjEwQmhDS1pRa0t1ZTJMMWNSeVk3QTRveHhvRjlvdlFXMFNtSVJPUWp3MDFCclQwQU01SUNLNmhLcG1iU3VudFlPRk5KajJxUlljNWxRRzhMWmtS?oc=5",
           "source": "quasa.io",
           "thumbnail": "",
-          "meta": "11h ago"
+          "meta": "23h ago"
         },
         {
           "title": "Exolyt – Plataforma de análise do TikTok, escuta social e acompanhamento de tendências",
@@ -59,7 +99,7 @@
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeGtFV0RhRVJxY2FmdlpZU1NTc3NGal92dC1pY0JPYWY4YmpWZ1ZHNHA3UUNucTZxQmpVajh4NTlqUEhuNjFLZV9RRkFCUTFURnk4YzN2T0FoTEpyWkpOQnlZNjBDR3MxWmlEdnlteTFxNUE0UDhBemN4V3ZmSWVjSDNCRHlrQUI2RHhyaURQRjFKcnJZcHlsOWhOMlVCT2pDZnFoZ2w0bzVMWUFkN2daTlJB?oc=5",
           "source": "quasa.io",
           "thumbnail": "",
-          "meta": "11h ago"
+          "meta": "23h ago"
         },
         {
           "title": "Luísa Sonza confirma que já escolheu data do casamento, mas faz mistério sobre o dia",
@@ -67,21 +107,13 @@
           "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMlRSSWhDbFJkRDhVdENfejl6X3hlLU1jb21udmtnb2Vxd1A4OW5jLVprd2FnV2tjMWxOYm9oajAxejM2QlZuRFBuR05DLUQ2WVVDRnpCUlZydzlULUpYT2JYYzc2Y2x2c0pUWjIwZWZpV1BwZVdPXy1FUHJXSWk5eTB3eGlxTzRDYmVlSFhabDF0SFc3YnBDUDZ2dVRQTWppUHR0cjdZRzB3T1VReEpKZXpSbmI4emMtbElUalMtY25hYXZvaU42ODRNNFk2TEVm0gHQAUFVX3lxTE0yVFJJaENsUmREOFV0Q196OXpfeGUtTWNvbW52a2dvZXF3UDg5bmMtWmt3YWdXa2MxbE5ib2hqMDF6MzZCVm5EUG5HTkMtRDZZVUNGekJSVnJ3OVQtSlhPYlhjNzZjbHZzSlRaMjBlZmlXUHBlV09fLUVQcldJaTl5MHd4aXFPNENiZWVIWFpsMXRIVzdicENQNnZ1VFBNamlQdHRyN1lHMHdPVVF4SkplelJuYjh6Yy1sSVRqUy1jbmFhdm9pTjY4NE00WTZMRWY?oc=5",
           "source": "RedeTV!",
           "thumbnail": "",
-          "meta": "15h ago"
+          "meta": "1d ago"
         },
         {
           "title": "Trend do fracasso: entenda por que expor derrotas de 2026 virou fenômeno nas redes",
           "subtitle": "",
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9sOC1LbkdhazdTekpoSnd6UUpzWUhFNUJ0WGIyODhXTzZZYXJjbzFDM01yRk82Tk0teE1oZ05yX0ExaDlQQTZmeUwyRVFBSTIxQVlTamZBR1hPZV9lQllWYlFKN3htT0FkVVVHQXZGRUlQLXZ3ZnZmaFVCOElBZw?oc=5",
           "source": "ncnews.com.br",
-          "thumbnail": "",
-          "meta": "22h ago"
-        },
-        {
-          "title": "Previsão de preço da Dogecoin (DOGE) 2026 2027 2028 - 2040",
-          "subtitle": "",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcG82Mi1KOUkzZ3ROemplLTVYZjVjTFpkQlVwR0IzeVMtNlNxeVoyQ2xFbkltRHJEemJ2MjVtQ2l5QnhqUGZ2SmRZS0ZSWXBMamwzWnZTU0tleG02dGhtdEpjd0RqY0UwSFpRSU15ZlBHRVJnS2tRUGJnUWhvdk85RVp2VEMyUUZROHFpYTltZlgzMTFtQ1h1TDV0VlRmY3c?oc=5",
-          "source": "Changelly",
           "thumbnail": "",
           "meta": "1d ago"
         },
@@ -99,7 +131,7 @@
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB6d3lCd1NRcV85bnRxa0phTS1qNmZtaVVnNmMxdkItSTE3MUVvYzNDSXd0OXBxcHNpbkVSaUlHS1U5aVJTZVNvaXJYV04wWUtkZzFlRGpTTXZaUHgxaWphWkVFVnRUQQ?oc=5",
           "source": "Clube de Criação",
           "thumbnail": "",
-          "meta": "1d ago"
+          "meta": "2d ago"
         },
         {
           "title": "“Coma seu skincare”: gelatina com frutas que viralizou nas redes sociais realmente faz bem para a pele?",
@@ -115,38 +147,6 @@
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWGg1TGRUbzJScnRFZDJYeXo0YkQ2dmtrdjFET0JsYUdDTEhRLWdOR2ZvS2VtQVVLNXhQaE50bGx4MndCS2dLTWltRExiNnA2ZFNiWU94a2NxOHotUkVYbTNRXzhhVlVtaFBRWDdJdGlZWmhyaVQzZEtVNlB5Zmt3M0d5LUdReG9iWXYtTXN6YXJ0UQ?oc=5",
           "source": "Perfect Corp.",
           "thumbnail": "",
-          "meta": "2d ago"
-        },
-        {
-          "title": "7 dicas para fazer um skincare eficiente sem gastar muito",
-          "subtitle": "",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdEUwbWVKOFpKOGs4RkpVSFE1RXluaUJyckhaSGwzZjZjOFN5QjFDWC16WEpBZDc4b2RoNGJfeEt1QnBEaVpKcTB6MFZiNkFxX3ZrdnJaYjhpcGhoYy1HVFlLbmh2U19VRG5oUEt2S1JhMzh4LUE0NDlJbVVIZl9vSWZZN0doZWVwNFRZald3eWg4NnRyTE9DTkk3bi00Z9IBowFBVV95cUxOZGRwM0pva28wdkdSTkVuV3N1dnItLUdwT1ViR3NSaF90X2xtdWpXWUZQQk1DdG80RHYtYWN4QndYZFkyeS1uaGhfUjQ2SlVSUWFvMHVaV3V2Ml94blpoaTRqRVFoMG56T0wzLVdnV3pmM3BfN3pCTW9NTUQzQjVBN3hXdU9TYzJjX25NYjY5R2hDbmRCY2FvRmhQSzhkR1RQQzM0?oc=5",
-          "source": "iG Delas",
-          "thumbnail": "",
-          "meta": "3d ago"
-        },
-        {
-          "title": "Namorada de entregador viraliza ao explicar por que o acompanha nas entregas",
-          "subtitle": "",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONmNJbUJKMlJKLXAzQlBKclVhc2QwT1ZXRUFyaGJ2ODFfS29mSGJ2QWRiNVZCTmpfWEY2aXN0dFNsNHZKMllmMTRHVk5ER0phOGVNbHUyOTV2Tm9yS19Qc2V5Z1pOUVlNcWUzZUp5V0dmaDdrODUybkNJNWIwdVNPQUtfOHhETzVid2cyT0FnNE92dDlIZzJwMi14RVpIQWhOX3pQWXhXaDVsZllSQnZuS05sNmVraURBbUNDdWlJS0FELU9RUkJzTG9oNFdoSU43WVkySkxFVTA3QmxUZGptaTRPdG5LRzdr0gHoAUFVX3lxTE42Y0ltQkoyUkotcDNCUEpyVWFzZDBPVldFQXJoYnY4MV9Lb2ZIYnZBZGI1VkJOal9YRjZpc3R0U2w0dkoyWWYxNEdWTkRHSmE4ZU1sdTI5NXZOb3JLX1BzZXlnWk5RWU1xZTNlSnlXR2ZoN2s4NTJuQ0k1YjB1U09BS184eERPNWJ3ZzJPQWc0T3Z0OUhnMnAyLXhFWkhBaE5felBZeFdoNWxmWVJCdm5LTmw2ZWtpREFtQ0N1aUlLQUQtT1FSQnNMb2g0V2hJTjdZWTJKTEVVMDdCbFRkam1pNE90bktHN2s?oc=5",
-          "source": "Pequenas Empresas & Grandes Negócios",
-          "thumbnail": "",
-          "meta": "3d ago"
-        },
-        {
-          "title": "Ranking dos artistas mais ouvidos do Spotify em novembro de 2026",
-          "subtitle": "",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9FTVlmS25YMk9MX0h6MW1vNXR3TWh3MTd0SXk2LXJCQ3JSQmNiZldSci1UeDM0MTJ1UmRJTVRiOHFWQU83bGJaVUlrbV93Wk5JOHVqYV9mM09hNDc0S1N0TmJ4MFA4NTcxSERvYkJuTkxUVjVGd3lyV09Tdw?oc=5",
-          "source": "Rap Mídia",
-          "thumbnail": "",
-          "meta": "3d ago"
-        },
-        {
-          "title": "Presidente do México entra na trend “Six Seven” durante discurso com crianças; entenda o significado do gesto que viralizou na internet - Mundo - Notícia",
-          "subtitle": "",
-          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNLU5FN3ptTWc1MUktMGYwaTYtckpCWVJadVJZaHMzYzctRFJ3cEM4R1RDTkRnMEEwQlA1QlhGTUVEYUc2dkdjZmN2c0pmRkQyZExBSmgzVEY0cWlaTURMckxYdXZpQkRSMlUwWGVoZXR0TzJhZDQtWjliT1JZS2dfRjkwZUpsTHBLQWgxLXRhOGJmWlV5VWZpYlBoSkhHV0Rtc0ktbFJQZWFFNGM0MUViZXl2TUZTSFk0Vk5fYWI1bkVFNnNzTWNDdGgyS1NsZFUzX19FejF1MnB4LUtuazk1aHFzdGE0MVJfamJ2eWc0TWxLTy0zWlJtcUg0VmYzRll4UG9TWjdGM3ZoYkd0?oc=5",
-          "source": "Portal Ponto PB",
-          "thumbnail": "",
           "meta": "3d ago"
         }
       ]
@@ -156,12 +156,36 @@
       "label": "Formatos de Reels em alta",
       "items": [
         {
-          "title": "Daqui a pouco o coração pula pra fora de tanto turu turu! 🤣 Fã de carteirinha, Bruna Biancardi ficou sem acreditar que recebeu um convite da própria Sandy para visitá-la no camarim durante a residência de shows com o irmão, Júnior, em 2027. A influencer g",
+          "title": "Um candidato com surdez em um dos ouvidos deverá ser incluído na lista de aprovados nas vagas reservadas a pessoas com deficiência no concurso do Senado Federal para analista legislativo, na especialidade Administração. A sentença é do juiz federal",
           "subtitle": "",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBXOVljUkF0ajQ1R3JaZ0tsaUlHb0dQbUU3QlA2T2hSTHhyVGZtZ3U5b1g3RmFxRTJIaVUwclNwVk9Felc1NnllXy16V3hpNW5ETmdLYWxB?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE92Ync5ZElRdm5ESWJ4Y2wtaTNSSUc4Q2laanBXd3R2bk5BRHEwZUsxSEZGT3p4RGJoM2wwYWxHa0RyZ1k2U2NpOWVMRFJaTnFzakE?oc=5",
           "source": "Instagram",
           "thumbnail": "",
-          "meta": "3h ago"
+          "meta": "just now"
+        },
+        {
+          "title": "Quem tá ansioso pro Carnaval? Aposto que Veveta tá mais ansiosa ainda! 🤭 Ivete Sangalo deu início à sua era de folia com uma carta aberta a Salvador, expressando todo seu amor pela cidade, e claro, pelo #Carnaval! “Essa beleza toda, essa força cultural,",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBEekpQZ1luQXM5WEN5WlVQeHFpSHkyZndqQWIzdC00QnFtaWhVS2pHbzlmRlBtVXM4ekdsOHp4RHBFbmhRMlROODdIWVpWTVYxb3FQeDlR?oc=5",
+          "source": "Instagram",
+          "thumbnail": "",
+          "meta": "2h ago"
+        },
+        {
+          "title": "Saiba quem é o maquiador brasileiro que conquistou mais de 18 países e transformou sua paixão pela beleza em um negócio internacional",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPeVdaZ0NDZUVSSmg0azBKbkhjOE5xTzdvdGxSRGZ4ZC1oQTQ2c2IyTWpzelpQbHplWFZ4c0ticUx6Z0o0UnFtcm5DU2RTVTRKQmN3REVFUXRvemFMN2t5YkE3Wl92OVJsS1JyYW4yTUUwdXJOclkyZUd6TzE3a1p6OW5NOW1zLW9LZnlaYWJTMmNaY0phT1A1V3JfSlo4bFIzUHZLbC1kNmFsTURzX2d4Um1WYkVCb2xHeklxWVE5dEpfQVF1dGhNc0J3VWJ0ckJaYkxmMGJ2M2NackhETkc1QjZkY1hqN1d0VGZFWVZjWGlLX0Y0aXU4eGo0bXpaa0hxMUhnVE42V0R1RWZRQ0wzREZUS2x0ZFV3UjBtb29rX0xnQdIBpwJBVV95cUxOSkFzdlV4QkFzZDNvWjByeXI4aERxamdKR1hyQ2FoMUp2aWI1RU10OXh0OG5aaWpJUFZwOUZNR3pfYlZ5LU5pbVBQT2QydjVnNzB4dl9POHZCbFNWeUw4b2tZTXhKcDJrRXlCTU5DT2VkR2ZPdHFYaElTRHZwSVRITkpzdm9KZ3BVM2RYSm54em5Tb0xCNTl5MjdBWnhUMDE4cVgwd0ZjMU1tWS0weHFjdS1vcjU1b1R1Vjdyb0IxVkNaQ2NZSWs3SW0xcl9KV1pKdE5vZUV4WXFuZm1VRUJoU1BVUzYtajBjc05lekVkSzBvdGNqRS02UVhHbmNpcVdXeHRBTGF2YzBYaDZXMG5YZkdKUmFERWp5VzVaTDh1U0NJTXMxLW44?oc=5",
+          "source": "NaTelinha",
+          "thumbnail": "",
+          "meta": "5h ago"
+        },
+        {
+          "title": "Vrauuuuuu! Que lapada!",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5KV2hNQ0xjazZENmM4Mnd0elo1aC1ZVG9YdHUtWXMxQUJ2Q3ZxTlpTeWx1MmhvLTh3MGNNc2dxcWl2X0pqTkVVa0Z5T29BNnRZNjROM1Jn?oc=5",
+          "source": "Instagram",
+          "thumbnail": "",
+          "meta": "6h ago"
         },
         {
           "title": "FLAMENGO JÁ TEM NOME DE POSSÍVEL NOVO DIRETOR DE FUTEBOL PORTUGUÊS NA MESA E AVALIA EX-TÉCNICO DA JUVENTUS!",
@@ -169,15 +193,7 @@
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9nNzctVWxacVdIcnNzWGxtSmdVVkVlWTRxbUF2WVFfeGljYVAtRGZFakhVQ21qcU91ZVVXaDIzVjlTdWJiczFKejhlc25KMnZlZFhKX0J3?oc=5",
           "source": "Instagram",
           "thumbnail": "",
-          "meta": "14h ago"
-        },
-        {
-          "title": "PRESIDENTE BAP REVELA O QUE QUER DO PRÓXIMO TÉCNICO DO FLAMENGO: “QUERO UM LEÃO COM FOME”",
-          "subtitle": "",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9tQzlSb1QyZnRoTW85VkE1ZmFSdlpHMlZSVzN1TlRDVXVLd2hTX1ZObEh5cTkwejJ6Z3NGNGJMX2ZJR09UZGpCVmIxVnptdllpNDNpbTVR?oc=5",
-          "source": "Instagram",
-          "thumbnail": "",
-          "meta": "16h ago"
+          "meta": "1d ago"
         },
         {
           "title": "Dezembro 2026 tendências de beleza: 5 ideias de maquilhagem e unhas da IG - nss g",
@@ -185,7 +201,15 @@
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fM0NvRjBybFU1TTF0MVpMRGNQWWtQaTFEZnlKYlJqVUFFV2Nyd0k2ZHJheEJGXzhjTnowMWdPMnJ5UHBhYklBUGZYc1FiZGIxNHZ1ZHBpeXgzRzZGdEpxNlJpM0ZJTnQ1Y3BjMFNnWTVwVTZF?oc=5",
           "source": "nss g-club",
           "thumbnail": "",
-          "meta": "22h ago"
+          "meta": "1d ago"
+        },
+        {
+          "title": "Saiu a lista dos mais ouvidos do Spotify em 2026! A plataforma divulgou nesta quarta-feira (2), os rankings globais e nacionais de artistas, músicas e álbuns que dominaram o ano. O coelhão Bad Bunny foi o artista mais ouvido no mundo e de quebra cravou",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5NVUpIU2NkcUMwa205Yklsa1ByY0hpV0oyLW1iOEFhZHpXem93YkRra2IycUIzYU84YWJNU3dIaFZCamFDR0xuVFY1M1Vaci1KT0E?oc=5",
+          "source": "Instagram",
+          "thumbnail": "",
+          "meta": "1d ago"
         },
         {
           "title": "OS CARAS TÃO SENDO REBAIXADOS!! QUE LOUCURA, MEUS AMIGOS! HAHAHA MANTÉM @panterareserva01",
@@ -233,7 +257,15 @@
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4ybmNYaUZZQWRYOC13eGNqd2R6TTF3bzFKZFRNcUdHbmcta0d2bUNvOEhUMHJ3THh5WE91cWlRRmw1T1J4N1hON0NzN1VrUUxmMldhLWtB?oc=5",
           "source": "Instagram",
           "thumbnail": "",
-          "meta": "1d ago"
+          "meta": "2d ago"
+        },
+        {
+          "title": "Alunos do Colégio Militar viralizam com trend de contagem regressiva para a formatura: \"faltam 30 dias\"",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQZTFsRXh3MHVMamtuRTdnYWdoT1IwVndOaXZFb2RlT3RKbVRieDRvZ1JUbGZaRkFmbmJjaTk2V3pUVVVBcnJiQXBMTkxDM1Y5MDhuejhPbEY4RW9fU2toajJwOFNWbm5RWV9WczdOU2U1Nk42LWlrcmswZy1rQjN4RXhkaWhaYUxONlJrNGcwYkMzdWswS29nRjdNYlFzZHYyc1RTVVhaVVNjRF9nMDFRcS1RNVI4a0szU0xtRWRBb0U5TFZraUd2V1J2LS1RVUJoUzJkbnBMblY2VWdyVkRuRmxrYjg?oc=5",
+          "source": "A Gazeta do Acre",
+          "thumbnail": "",
+          "meta": "2d ago"
         },
         {
           "title": "Virginia Fonseca testa trend de inteligência artificial e se surpreende: \"Sem palavras\"",
@@ -252,52 +284,20 @@
           "meta": "2d ago"
         },
         {
-          "title": "SERÁ A ÚLTIMA RODINHA DE JARDIM COMANDANDO O FLAMENGO?",
+          "title": "Ludmilla terá O Kannalha e outros artistas em projeto de funk para o verão",
           "subtitle": "",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8yNE1BNnZBRGFReE55eUZ0WmlJazRFejRFMXZESlpFNEVKLTBYNWNPYmNKd2cyYTVSOEFWUmlZYXI2OXhsVDdabXUwNFlRWEp5Q3BvUFFn?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRE12czdldWFVZGk1bWMtNFRYUVJ2bGRiWWg3eWw1eXRrY1Brd0RiX2t0bVlwaTlfaXp3alhld0JuY2J3elFlck1XaVpJZ0ZDU1ppU1NjNzcwTW52cmpWTU9SQVVmZkJDYzFNaXhiU2NwMVFmN2hvZ3FEMXA1aXdDT25QajJZSlR0c0dNZ1dBQ1NSNjRsTFBpVVBfeVRVQlBJZGRZWU8ySnMzVmlx?oc=5",
+          "source": "papelpop",
+          "thumbnail": "",
+          "meta": "3d ago"
+        },
+        {
+          "title": "MPE investiga se prefeita de Várzea Grande avalizou interrupção de auditoria para apurar fraudes SUSPEITAS NO DAE 📲 Matéria completa no link da bio — odocumento.com.br #politica #cuiaba #matogrosso #noticias #odocumento",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE10MXc4T3NJZWEzekREd1Q5aE5zbndTVFVmREp5bGtPRUVVT3RDU0ZINlV3RERhUTdtWHJHOEJrcV9vaUpqUXpuX1lWUjd1ZzIxZFE?oc=5",
           "source": "Instagram",
           "thumbnail": "",
-          "meta": "2d ago"
-        },
-        {
-          "title": "Virginia pede conselho à Inteligência Artificial e é detonada pela plataforma",
-          "subtitle": "",
-          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNZHNIRk1zUENlTlRKaEQ1UE00eEZYTnFwU0tmR2V1b0RMdnNuVm5fWGc4dVZoQ2h0SEdDREtIZFczUXhkUHRBN3R5QTQ3cVgyR3h4ZzZiVUZ2WHU3Mm5VSVJOQUdWUmloc01mNTVkcVFUeXFGemQySk95cGpacGVSejB6ZjA3UzIwNThPbWsyQ1Y4eFh4eWloOG83VEZKT05faV9MMGlZV3dORTR0Q1JpNTE1RUZNbmdOLVlXUjE0dnlGTXNYWmc3d3hVaGY0R0tUeEpKaW9tcXBLdnJXbUNKdWg2dVBBWktHYnlEbzJ5emM4XzVNVi1tMEp30gH6AUFVX3lxTE1kc0hGTXNQQ2VOVEpoRDVQTTR4RlhOcXBTS2ZHZXVvREx2c25Wbl9YZzh1VmhDaHRIR0NES0hkVzNReGRQdEE3dHlBNDdxWDJHeHhnNmJVRnZYdTcyblVJUk5BR1ZSaWhzTWY1NWRxUVR5cUZ6ZDJKT3lwalpwZVJ6MHpmMDdTMjA1OE9tazJDVjh4WHh5aWg4bzdURkpPTl9pX0wwaVlXd05FNHRDUmk1MTVFRk1uZ04tWVdSMTR2eUZNc1haZzd3eFVoZjRHS1R4Skppb21xcEt2cldtQ0p1aDZ1UEFaS0dieURvMnl6YzhfNU1WLW0wSnc?oc=5",
-          "source": "Correio Braziliense",
-          "thumbnail": "",
-          "meta": "2d ago"
-        },
-        {
-          "title": "Virginia Fonseca compartilha conselho de IA e reage: 'Me deixou sem palavras'",
-          "subtitle": "",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOazAwWFVZSkZGSmltVFZtaWJENU16MjV5QkZXT1hiVVFGQzN4MWdRRWtIazRjQ3hZaXN6YlFjTHdTQTdOcTZkUmxWTjlEdU1NMUtvTnlUcV9lb2U3cWlOUHVPYmlUMDdNcUFTYWhZWUFpQ1ZWTG1FbGZnQTlTRWlpX0Fqem5CaU9WY256YVhBc0VteHM0RGU2UUtsaVBsMWhRTG9kWG5NN2xNcllJZFl1NldCbFJEVjl2S2tIYmM0aVZCbndvOGVQekdaWS1mNmlMRW53T3Y3QQ?oc=5",
-          "source": "Estrelando",
-          "thumbnail": "",
-          "meta": "2d ago"
-        },
-        {
-          "title": "Virginia Fonseca faz trend com IA e recebe resposta surpreendente",
-          "subtitle": "",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdnVwSlB6WlRtd3p1RHYwMGFndWt4dFhIdGFKNUllb0s4ZTl4V04yUk0tdjBDeXpWU3hxN2RkNkZsZ2Q3VUo1d3BwLVh6Yzc2b21fS1J2SnNhYWZEUWJ6ak5lQ1N6NjVkaVhIQndIZExyS2RteXhocVBFOXBXTGVTMkhJZkpSUm0yT2FwQ2hjQW8tZEVPSk9EcXN3dnUxdWRoekRzctIBqgFBVV95cUxPRmpGX1Z6bVM4X0VjdDVYR3ZScnJSQV9Ka00wVnFLUkxBRlhWaGpkSWFvbTZWZUgxdVktTGpOam1rT3RYSGprUURfajh2UzNDbE9qbjdpVVo5Y1piQllaaEdCbGotRmRjNUxjaFZ1bWNIaWxJQnVoNGIzMjlybkcxWnUycElLZDBhVkRGLUhJQXg5ellJdWRtSUJEZkdGZEgwdU1jdU0wTlhRZw?oc=5",
-          "source": "iG Gente",
-          "thumbnail": "",
-          "meta": "2d ago"
-        },
-        {
-          "title": "Virginia Fonseca faz brincadeira com IA e leva 'bronca': 'Sem palavras'",
-          "subtitle": "",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQzFWS3hZdGozTFE1Wkc3Qk51cmhRZEpSMUl5TWFaendLMm1lMEI2WmRtMUZodjBGSy1LdTRzYXdPazVkYWFKeGhDMFFUT01iUlhqd09WZk5vQno2bElnY0M5VTR4UnlRcFVqNi1yUTNhdXlhTERVOGZSY1FGWl9DOGtHbm5PNkp0aFV0ekE2MW5TYmd3TXlOc1ZZWXNKVEhWMUNiY0x4Q3VNbmJnUlU1aUFYTQ?oc=5",
-          "source": "Jornal Correio",
-          "thumbnail": "",
-          "meta": "2d ago"
-        },
-        {
-          "title": "Como fazer as unhas: ideias, padrões e cores para a arte de unhas de dezembro de 2026 - nss g",
-          "subtitle": "",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVjNxd1ZiX1BIcHlPTlNPQXJBU2dLYlBtUnNlZzNRdXVZbC1OVEZyYTZXcjdlWHZGNldaeEJNX0ZnVUE2UGZteG1GMHZuanBLMnBmR1VDMlBfdHZFdFdqeG9JUmJSZkVINkZxdHNkNEpVcUxPXzlTem1SNEFWa3hTMDcyM1I?oc=5",
-          "source": "nss g-club",
-          "thumbnail": "",
-          "meta": "2d ago"
+          "meta": "3d ago"
         }
       ]
     },
@@ -306,12 +306,20 @@
       "label": "Músicas e áudios virais",
       "items": [
         {
+          "title": "CORTIS é o artista global do ano no TikTok em 2026",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56SG8zd3JIYnZlTjNURm1ZcV9QbGRxdVZfU0JmcEhVRzdKYjVndzRRb3o5WGJGN0Y1T1k0TC1JdjVEcVZ2bWp5UGJpYVRtU0tiWUtmU01Dc0ViN2RlRGdUUTVVQ1I5ZVJjU2RUcTZMOGY?oc=5",
+          "source": "Billboard Brasil",
+          "thumbnail": "",
+          "meta": "5h ago"
+        },
+        {
           "title": "Olivia Rodrigo: como TikTok e Spotify transformaram a cantora em fenômeno",
           "subtitle": "",
           "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQVG94amF6Qjd4QWFGOExOOC0wbGI2TEtibkZ2dERPT1g1cHdLX1N4RTF6S0daM3oydXRmRWJjRVJkcHRXaHZZdkFON0FSU3VwcjZnTl9sVlRzS1RDdVBQTmZwUFhGbXJhRExMdkFreWxZSGZIa2JuS2JuXzUwTmJURGpucGJOeUpEMHE1ZC1VTUVJeEIxMmhiT293ZkxsVW1zSUo1VGt6bkJsWHdHTk1HTmJua0ozTzEwbUxOVXc1NTFIOWliVlFpeGU1Y05OUnNQNnF0SFpra0tEZnlQU0RweTlOdHFldUVXamRZS05LX1dJVzBSV2IwR0xvLTZES1NndE1hVGxUSEl4X09oMjlzdTFSaEY0UHM?oc=5",
           "source": "Terra",
           "thumbnail": "",
-          "meta": "13h ago"
+          "meta": "1d ago"
         },
         {
           "title": "Mariana Fagundes e Jeninho vencem TikTok Awards com hit de 500 milhões",
@@ -319,15 +327,23 @@
           "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPX2d5dmNPQ0RQb0xTcGMyWGFHcEtZVmNzWm5sWTNKeThLc0hsZnVxZnAwd0RoUmZWN0d4bDRySWJZN1NXRTVmMjlJTjd2MTRyVkF6ZklZaVhVZVJVX0p0UEhzRWNCb3BqY0tvNWVuWEVtUXkyZUlGQWVoRl9RMEJ2QVpGeHFKVVoxd0lRZG91Z0RTNW9ndU93TzFRZXhVcDVPcVk1dzQ4a0h3SktDRlNrLURFeVYxTmRmNWo4eU1qMW1aZjQwZDc1ZWhUcTY5bmRVMnVTdnpyT1JacXk5VWphYncxbFc?oc=5",
           "source": "Terra",
           "thumbnail": "",
-          "meta": "14h ago"
+          "meta": "1d ago"
         },
         {
-          "title": "ถ้าวันนี้ไม่เห็นค่า กลับมาวันหน้าก็ได้นะ ติดตามชมซีรีส์ Love On Hire |... | TikTok",
+          "title": "Lauana Prado agita TikTok Awards 2026 com hit sertanejo",
           "subtitle": "",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE82dmlKVHdfbGlYY01MZFdoekdBeC1acmdySFY4Tm1HMS05NnY4dTRLNlZDR1dKVk1Sa21V?oc=5",
-          "source": "Howl.Link",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMW1Wb2diYjBEaUJnYXRESnIxNHY2Sm9scmdIRHd2dE9ZbDljcmlCQVVzbVQzbnUxV21kRm5RS0VNeWNXbUhOSXJocmJHRlpYQlR6RmlnR2cySHVBRGR4QzRmeVNpRWxsTXVJVVYyVld4eVdjQ1Z1SmtfNURPZHBWVE9MZndKMXcw?oc=5",
+          "source": "Clube FM Brasil",
           "thumbnail": "",
-          "meta": "18h ago"
+          "meta": "1d ago"
+        },
+        {
+          "title": "Do TikTok ao Lollapalooza: quem são as divas pop da geração dos virais que dominam line-up",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQclJDYWVnWGZpSzRmNFZqUFdIQ1U3X0UxY1JZZ0YtaHpZSmE1b2dSU3V0M2hlMHZKb2NZaXRjWnYtMTQ3Nl90eVZCV293SUZ5MUd5a0JGQmdKc2pKSUw1TlF6c19HWFpBSTlJQV9pUmlCMElnbUp0MXFBcnlGeUJLTHNFZkdsVGQxUlV2cDdNT3YyeXR5WVN5ZF9QYjhHVVdRSXFfOEF6aXozbnN6ZldWNkpvcElfREU4YWhBT0gwRjhVWTVlQ0kyamJwNVJUd3duVGwxR00xamFuSkJZNF9BS1pJeFNsQ3pTZExV0gH6AUFVX3lxTFBRNFo0UDVpYkN4VDktVVg2MXpldFhNRVU3ZlMzb2ZoTDM1SWNCeHhKN2Ric0VNQ0YyRUhnaHRIekFZX3N0MnFuX3dLRU82SEdTQ0ZHRXppRkZPQXJ6WUZ0elFPVUpYSHJKeXFFTVdtWThNRi12eUNzMVgwV3BWVUZvYUdaN1EtTkpmZTZaZXNVN2ltOXA4bmtPQkdVUGFxR1JGWWt4VThIbVpweDlJYTRRcm5XNWozbVU2S3k5Y3FFUWVBRGVvRVNlLUh6S3NnUGFETDEyQlJleUdXX01rOXFnd0pNZUF5Q0FjVm5zUE5CTllRenV6eno0Snc?oc=5",
+          "source": "Gshow",
+          "thumbnail": "",
+          "meta": "1d ago"
         },
         {
           "title": "TikTok Awards 2026: veja todos os vencedores da premiação",
@@ -351,7 +367,7 @@
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNR3JzU3ktRHczTDgtcWVFWnltUjY2Xy1KVGNoc25Yb1RYYU93NVU1RnFYRmg1ckFtVlNpTzgzZnZscXVSZUxkNk4yRDdFckkwRHlPUVdUUzE4eHNldUlYanI3Y2FVQUxZT1gzYXI4eXJ1cUtrd3luTExSQmVIM2tMcVduWHk5blRjemNOQWJOdw?oc=5",
           "source": "Trambicast",
           "thumbnail": "",
-          "meta": "1d ago"
+          "meta": "2d ago"
         },
         {
           "title": "Jeninho e Mariana Fagundes vencem prêmio de TikTok com hit sertanejo-funk",
@@ -359,15 +375,39 @@
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeF9vMnNkNWZUcXJJcHJodnR2TDN0R3U1VUJhZlB4ZVVhUDZqbXhmd2xRNnpBTlFxdnZNbmllMzRkbjJCUUpqa05MOU9KbG16dnhwdVBHcWNXVzhwNWlhcTYxeDVCaGsxVEN2VkxUcGdzTGhJTG1fRXJxbnNQTnVacWFuRFBkWExsdzAtMnBfeXVUT0tSQVNNb1haWXhHcDFhYnRfSU01RVBMaVA3R3pOM0Jmbw?oc=5",
           "source": "bra1.com.br",
           "thumbnail": "",
-          "meta": "1d ago"
+          "meta": "2d ago"
         },
         {
-          "title": "Amara lança EP de estreia após viralizar com versões sertanejas de hits globais",
+          "title": "Quatro músicas de outros anos entraram no top 5 global do Spotify; veja",
           "subtitle": "",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbEdxR3ZuVWhneUdIZzNyVk5CNFNvOTRfZXVHeVJMN0YwcDlMTk93ME1GcHpHLXlZb2ZQb0x1VnhiandDT1NuVjBsc0pwdUozVkpqM3lzc1VzQVBwaC1Bd3poTUFuTTVUeDZOSXMyU1pQdTBxaTdKSWNyNkkyZlZQdXVfR3BkTFZGVzhnZWpzNXQzZHBHMVNOZDg1YzZNU05YMHFYbFZWOWdoc1BfLUY3djhzT0VmNWFkaEN4LXAtMUo3U3QtTDNPZC1SVWtCUdIBzgFBVV95cUxNbEdxR3ZuVWhneUdIZzNyVk5CNFNvOTRfZXVHeVJMN0YwcDlMTk93ME1GcHpHLXlZb2ZQb0x1VnhiandDT1NuVjBsc0pwdUozVkpqM3lzc1VzQVBwaC1Bd3poTUFuTTVUeDZOSXMyU1pQdTBxaTdKSWNyNkkyZlZQdXVfR3BkTFZGVzhnZWpzNXQzZHBHMVNOZDg1YzZNU05YMHFYbFZWOWdoc1BfLUY3djhzT0VmNWFkaEN4LXAtMUo3U3QtTDNPZC1SVWtCUQ?oc=5",
-          "source": "Cenapop",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWXh0RE9NdmhMWjRpVnZzMUdPSTd4dzF4WTBQS2JZaVRiMXgzRFctc2VoWkgyOUh6RGtXcmJDVF9LOVRwVFhaZTVDamhaNkZaUmZGSk5RaFRlbmR6emplR216bUtWVE9xa3d1UHFuVzA4YnVjVHJRZ3VjT0pydi1KdVgtLVF5M1VKdUxBemt5bi05R01wTTIxRHVWZHdMUENDWDh4VUI4QmItckljS1RUS1Jfa9IBswFBVV95cUxOWXh0RE9NdmhMWjRpVnZzMUdPSTd4dzF4WTBQS2JZaVRiMXgzRFctc2VoWkgyOUh6RGtXcmJDVF9LOVRwVFhaZTVDamhaNkZaUmZGSk5RaFRlbmR6emplR216bUtWVE9xa3d1UHFuVzA4YnVjVHJRZ3VjT0pydi1KdVgtLVF5M1VKdUxBemt5bi05R01wTTIxRHVWZHdMUENDWDh4VUI4QmItckljS1RUS1Jfaw?oc=5",
+          "source": "TodaTeen",
           "thumbnail": "",
           "meta": "2d ago"
+        },
+        {
+          "title": "TIKTOK AWARDS | Marina Sena, Lauana Prado, MC Livinho e outros famosos revelam o que mais consomem nas redes sociais 📲Leia mais na #Folha: folha.com/hashtag 🎥 Isabella Candido #hashtag #videosdafolha #tiktokawards #marinasena #livinho #lau",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1abzRHOVZjanR2Z25ITmdkcUNVbFg2UXgzX3hWaWx0eEhtc3B3NHZvUDdsUVN4OG1IUXlmcWhnWFJBOEhZblpsU3hpdXB3bDdwVDZQRmpn?oc=5",
+          "source": "Instagram",
+          "thumbnail": "",
+          "meta": "2d ago"
+        },
+        {
+          "title": "Mazzola e Liminha revelam bastidores de hits na SIM SP",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPV1hsLTFReFUwVVRHN1lZZWQ4X3RuN3pYNl9QU0JqVm9TU2QxM19TdldOOVJiZ3JRcFltWm1GT2dVc1BIRXZobXFiV1hiN2kyckxqSFM1eUVQaEN3bzlyem9DazhlVmE4NlhWaWxRblpxUWhhUkRMb1hvSDk4UGtBdmpHYXNmbnRJYU5maGpB?oc=5",
+          "source": "Trambicast",
+          "thumbnail": "",
+          "meta": "3d ago"
+        },
+        {
+          "title": "De vídeos virais às paradas: o poder do TikTok na música",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORXU5bVBkVnRYcV9EZHI3czNxMXJtRF90azlyNER6b1Myek4yR0RIUnd3dlZ4RWpMYkg5MDkyNzlPdlBwVmFkS05DV09ub0xmdElsUUhZT3liUVFURE05QnBOblhHelMtUDRaR0RWQ0dtSnZLeFVCblNuYkJSUUxtc2lidUlFZGJpRjFPQ3lwaDFPMDRSd3ROTmh4RHp0cmtWMUE?oc=5",
+          "source": "Fast Company Brasil",
+          "thumbnail": "",
+          "meta": "4d ago"
         },
         {
           "title": "Calão em Downing Street, GTA e (muita) cerveja. A aposta dos políticos no TikTok",
@@ -375,15 +415,7 @@
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMGdwQzVWa0d6TUtuQzlEc2JoSFE2U2hWS21OcmdKSlRDSVdHbkpHRXFKUEFoMFZXTU1NYl9iZmlhRlBvYU5YVWQtNVNLVEtpdjRYYlpuN3piUHJoLThmMDdCSmI3c2JnTmJIRWlwM0NneFh3aWlXVHZubHhDa3ZsRmFBd0F2SkVleXZQNXFuSC1RVWwtQmZLMFNZY1U1dEFwUVRZcUdESUI5T09iTnc?oc=5",
           "source": "Observador",
           "thumbnail": "",
-          "meta": "4d ago"
-        },
-        {
-          "title": "Ator de ‘Escola de Rock’ se reúne com Jack Black em novo álbum de country",
-          "subtitle": "",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOFEtR1AtU01ZYnI5ZGVrQnVHbFBWOHVpdUlCT1loY2J3YkNMQVVkZXI1MHI3a3FtREMxSmpGVTg3NHBDRTduaUdSMF9Ubk5JY2JRWXpJbUE1MWF0UW5Wa1BJd0tGOXpkUkh5cDBOR0RVQk9pb0VvUE1KcXFpeVNpd0EtRW5jbWFNTTd2eDZBTkJ2aDV0V3I0Y3VsNW54ZDV2OG1YX3B6VkdWUWc?oc=5",
-          "source": "Rolling Stone Brasil",
-          "thumbnail": "",
-          "meta": "6d ago"
+          "meta": "5d ago"
         }
       ]
     }
@@ -399,7 +431,7 @@
     },
     {
       "key": "viral_sounds",
-      "count": 10
+      "count": 14
     },
     {
       "key": "creator_chatter",
