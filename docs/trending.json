@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-09T06:48:02.612835+00:00",
+  "scraped_at": "2026-12-10T00:56:27.433230+00:00",
   "region": "BR",
   "source": "tokchart.com",
   "count": 20,
@@ -155,7 +155,7 @@
       "tiktok_uses": 0,
       "tiktok_uses_24h": 0,
       "tiktok_link": "https://www.tiktok.com/search?q=Resenha%20011%20MC%20Livinho%2C%20Mc%20Don%20Juan%2C%20DG%20e%20Batid%C3%A3o%20Stronda%20%2B1",
-      "cover": "",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b8/8e/b3/b88eb326-ade3-1469-cb1e-d3b0b7952106/cover.jpg/400x400cc.jpg",
       "period_days": 30
     },
     {
@@ -251,7 +251,7 @@
       "tiktok_uses": 0,
       "tiktok_uses_24h": 0,
       "tiktok_link": "https://www.tiktok.com/search?q=All%20I%20Want%20for%20Christmas%20Is%20You%20Mariah%20Carey",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/1200x630bb.jpg",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/400x400cc.jpg",
       "period_days": 30
     }
   ]
