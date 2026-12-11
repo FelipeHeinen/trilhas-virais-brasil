@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-10T16:55:17.577067+00:00",
+  "scraped_at": "2026-12-11T09:16:21.533213+00:00",
   "region": "BR",
   "source": "tokchart.com",
   "count": 20,
@@ -65,29 +65,17 @@
     {
       "rank": 5,
       "title": "Áudio original",
-      "artist": "de musiclovers",
+      "artist": "de allen",
       "genre": "",
-      "clip_id": "7584677567819434783",
-      "tiktok_uses": 249000,
-      "tiktok_uses_24h": 19700,
-      "tiktok_link": "https://www.tiktok.com/music/-7584677567819434783",
-      "cover": "https://assets.tokchart.com/images/sounds_data/cover/8f/8fe09af7808e9456b41a97bbce879a8788c9b0ac814078ed70410d1176046235.webp",
+      "clip_id": "7713699649445514002",
+      "tiktok_uses": 2308,
+      "tiktok_uses_24h": 250,
+      "tiktok_link": "https://www.tiktok.com/music/-7713699649445514002",
+      "cover": "https://assets.tokchart.com/images/sounds_data/cover/c6/c688d59b6128b66a45c5631c323eb590c565a89f9c10cf654eaf0a500bd704af.webp",
       "period_days": 7
     },
     {
       "rank": 6,
-      "title": "Áudio original",
-      "artist": "de DJ PAUL BIGATA OFFICIAL 2.0",
-      "genre": "",
-      "clip_id": "Áudio original|de DJ PAUL BIGATA OFFICIAL 2.0",
-      "tiktok_uses": 1000000,
-      "tiktok_uses_24h": 43012,
-      "tiktok_link": "https://www.tiktok.com/search?q=%C3%81udio%20original%20de%20DJ%20PAUL%20BIGATA%20OFFICIAL%202.0",
-      "cover": "https://assets.tokchart.com/images/sounds_data/cover/87/879bb13dd1b876796c6e7a13667a8aac59317b34d6cac2de2cdb8ec4f83d09ed.webp",
-      "period_days": 7
-    },
-    {
-      "rank": 7,
       "title": "Áudio original",
       "artist": "de ANA LIZ",
       "genre": "",
@@ -99,39 +87,51 @@
       "period_days": 7
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "Áudio original",
-      "artist": "de DOISERRI🔝🏌🏽",
+      "artist": "de DJ PAUL BIGATA OFFICIAL 2.0",
       "genre": "",
-      "clip_id": "7708143687099845397",
-      "tiktok_uses": 75000,
-      "tiktok_uses_24h": 4800,
-      "tiktok_link": "https://www.tiktok.com/music/-7708143687099845397",
-      "cover": "https://assets.tokchart.com/images/sounds_data/cover/83/83eda572989f8d9eab7777017e859c19037d4f598878c08e38059c5302dc472a.webp",
+      "clip_id": "Áudio original|de DJ PAUL BIGATA OFFICIAL 2.0",
+      "tiktok_uses": 1000000,
+      "tiktok_uses_24h": 43012,
+      "tiktok_link": "https://www.tiktok.com/search?q=%C3%81udio%20original%20de%20DJ%20PAUL%20BIGATA%20OFFICIAL%202.0",
+      "cover": "https://assets.tokchart.com/images/sounds_data/cover/87/879bb13dd1b876796c6e7a13667a8aac59317b34d6cac2de2cdb8ec4f83d09ed.webp",
+      "period_days": 7
+    },
+    {
+      "rank": 8,
+      "title": "Medo Dos Beija-Flores",
+      "artist": "juliaerafaelaoficial & Pedro Henrique e João Victor",
+      "genre": "",
+      "clip_id": "7683584444528232464",
+      "tiktok_uses": 34000,
+      "tiktok_uses_24h": 800,
+      "tiktok_link": "https://www.tiktok.com/music/-7683584444528232464",
+      "cover": "https://assets.tokchart.com/images/sounds_data/cover/ee/eee45e6cdd230f090b6031e6588655ab332b3867dd26892832d4aa604046d285.webp",
       "period_days": 7
     },
     {
       "rank": 9,
       "title": "Áudio original",
-      "artist": "de Liderança Previas",
+      "artist": "de iguzincantor",
       "genre": "",
-      "clip_id": "7701126854530403090",
-      "tiktok_uses": 81000,
-      "tiktok_uses_24h": 1900,
-      "tiktok_link": "https://www.tiktok.com/music/-7701126854530403090",
-      "cover": "https://assets.tokchart.com/images/sounds_data/cover/dc/dcf6e3be13955295915d5a63463147ed8ca178be63e46d86b82631e7ec2851f3.webp",
+      "clip_id": "7701089895310445332",
+      "tiktok_uses": 91000,
+      "tiktok_uses_24h": 1600,
+      "tiktok_link": "https://www.tiktok.com/music/-7701089895310445332",
+      "cover": "https://assets.tokchart.com/images/sounds_data/cover/a6/a6f1609e72b74a762f263fed5e9630780a9817b26117d41d564b3f2e6005d6a8.webp",
       "period_days": 7
     },
     {
       "rank": 10,
       "title": "Áudio original",
-      "artist": "de allen",
+      "artist": "de Léo Santana",
       "genre": "",
-      "clip_id": "7713699649445514002",
-      "tiktok_uses": 2308,
-      "tiktok_uses_24h": 250,
-      "tiktok_link": "https://www.tiktok.com/music/-7713699649445514002",
-      "cover": "https://assets.tokchart.com/images/sounds_data/cover/c6/c688d59b6128b66a45c5631c323eb590c565a89f9c10cf654eaf0a500bd704af.webp",
+      "clip_id": "7710007619571256085",
+      "tiktok_uses": 5328,
+      "tiktok_uses_24h": 557,
+      "tiktok_link": "https://www.tiktok.com/music/-7710007619571256085",
+      "cover": "https://assets.tokchart.com/images/sounds_data/cover/88/888d5eba55056d87be78ddd755499c27370bf91f63a6b5b44b2c9fe02661ccee.webp",
       "period_days": 7
     },
     {
@@ -160,18 +160,6 @@
     },
     {
       "rank": 3,
-      "title": "BATE COXA",
-      "artist": "Gordinho Bolado, MC Marsha, Mc Iguinho Ct +1",
-      "genre": "Pop",
-      "clip_id": "BATE COXA|Gordinho Bolado, MC Marsha, Mc Iguinho Ct +1",
-      "tiktok_uses": 0,
-      "tiktok_uses_24h": 0,
-      "tiktok_link": "https://www.tiktok.com/search?q=BATE%20COXA%20Gordinho%20Bolado%2C%20MC%20Marsha%2C%20Mc%20Iguinho%20Ct%20%2B1",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/89/eb/b2/89ebb256-fcc0-c379-f013-4f5ade0351f7/196874987421.jpg/400x400cc.jpg",
-      "period_days": 30
-    },
-    {
-      "rank": 4,
       "title": "DESFILE BÉLICO",
       "artist": "TOKIODK, Pietro Zucaratto",
       "genre": "Hip-Hop/Rap",
@@ -180,6 +168,18 @@
       "tiktok_uses_24h": 0,
       "tiktok_link": "https://www.tiktok.com/search?q=DESFILE%20B%C3%89LICO%20TOKIODK%2C%20Pietro%20Zucaratto",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2c/a0/37/2ca037a3-155c-f763-4516-093b1202f55c/1200220411252.jpg/400x400cc.jpg",
+      "period_days": 30
+    },
+    {
+      "rank": 4,
+      "title": "BATE COXA",
+      "artist": "Gordinho Bolado, MC Marsha, Mc Iguinho Ct +1",
+      "genre": "Pop",
+      "clip_id": "BATE COXA|Gordinho Bolado, MC Marsha, Mc Iguinho Ct +1",
+      "tiktok_uses": 0,
+      "tiktok_uses_24h": 0,
+      "tiktok_link": "https://www.tiktok.com/search?q=BATE%20COXA%20Gordinho%20Bolado%2C%20MC%20Marsha%2C%20Mc%20Iguinho%20Ct%20%2B1",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/89/eb/b2/89ebb256-fcc0-c379-f013-4f5ade0351f7/196874987421.jpg/400x400cc.jpg",
       "period_days": 30
     },
     {
@@ -208,18 +208,6 @@
     },
     {
       "rank": 7,
-      "title": "03' Bonnie & Clyde",
-      "artist": "Jay-Z",
-      "genre": "Hip-Hop/Rap",
-      "clip_id": "03' Bonnie & Clyde|Jay-Z",
-      "tiktok_uses": 0,
-      "tiktok_uses_24h": 0,
-      "tiktok_link": "https://www.tiktok.com/search?q=03%27%20Bonnie%20%26%20Clyde%20Jay-Z",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/44/fc/ec/44fcec37-5788-0850-78d3-f5fcc6ae5df0/06UMGIM10017.rgb.jpg/400x400cc.jpg",
-      "period_days": 30
-    },
-    {
-      "rank": 8,
       "title": "Geme Baixo",
       "artist": "MC Jvila, DJ Dael, Menor MC +1",
       "genre": "Brazilian",
@@ -231,7 +219,31 @@
       "period_days": 30
     },
     {
+      "rank": 8,
+      "title": "03' Bonnie & Clyde",
+      "artist": "Jay-Z",
+      "genre": "Hip-Hop/Rap",
+      "clip_id": "03' Bonnie & Clyde|Jay-Z",
+      "tiktok_uses": 0,
+      "tiktok_uses_24h": 0,
+      "tiktok_link": "https://www.tiktok.com/search?q=03%27%20Bonnie%20%26%20Clyde%20Jay-Z",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/44/fc/ec/44fcec37-5788-0850-78d3-f5fcc6ae5df0/06UMGIM10017.rgb.jpg/400x400cc.jpg",
+      "period_days": 30
+    },
+    {
       "rank": 9,
+      "title": "Minha Terapia",
+      "artist": "Léo Santana",
+      "genre": "–",
+      "clip_id": "Minha Terapia|Léo Santana",
+      "tiktok_uses": 0,
+      "tiktok_uses_24h": 0,
+      "tiktok_link": "https://www.tiktok.com/search?q=Minha%20Terapia%20L%C3%A9o%20Santana",
+      "cover": "",
+      "period_days": 30
+    },
+    {
+      "rank": 10,
       "title": "All I Want for Christmas Is You",
       "artist": "Mariah Carey",
       "genre": "Christmas: Pop",
@@ -240,18 +252,6 @@
       "tiktok_uses_24h": 0,
       "tiktok_link": "https://www.tiktok.com/search?q=All%20I%20Want%20for%20Christmas%20Is%20You%20Mariah%20Carey",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/400x400cc.jpg",
-      "period_days": 30
-    },
-    {
-      "rank": 10,
-      "title": "Bandoleira (feat. MC Meno K, Mc Lele JP & Mc Jvila)",
-      "artist": "MC Lele JP, MC Meno K, Nego Trufa +4",
-      "genre": "Funk",
-      "clip_id": "Bandoleira (feat. MC Meno K, Mc Lele JP & Mc Jvila)|MC Lele JP, MC Meno K, Nego Trufa +4",
-      "tiktok_uses": 0,
-      "tiktok_uses_24h": 0,
-      "tiktok_link": "https://www.tiktok.com/search?q=Bandoleira%20%28feat.%20MC%20Meno%20K%2C%20Mc%20Lele%20JP%20%26%20Mc%20Jvila%29%20MC%20Lele%20JP%2C%20MC%20Meno%20K%2C%20Nego%20Trufa%20%2B4",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d8/bc/7c/d8bc7c5c-fa77-9afb-1737-62d2ffb2f30f/1200220289295.jpg/400x400cc.jpg",
       "period_days": 30
     }
   ]
