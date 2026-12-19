@@ -1,34 +1,453 @@
 {
-  "scraped_at": "2026-12-19T15:30:55.166752+00:00",
+  "scraped_at": "2026-12-19T21:24:10.815733+00:00",
   "sections": [
     {
       "key": "tiktok_formats",
       "label": "Formatos de vídeo em alta no TikTok",
-      "items": []
+      "items": [
+        {
+          "title": "zeara",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5fS1BseTIzeDFxdGY2aldjNmlWS1NtUUxUTUFHVGlLTVZ0bHZEVU04R0ZWR3p4cU5KMURz?oc=5",
+          "source": "Howl.link",
+          "thumbnail": "",
+          "meta": "11h ago"
+        },
+        {
+          "title": "TikTok · Se1e.snล์p_",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFByd3BMVDh3emd2cDc0YjdTRm10cGRON3dSUTNFNG5MNGlpSVBsWGtfTHlVaUs0UVR1WFln?oc=5",
+          "source": "Howl.link",
+          "thumbnail": "",
+          "meta": "19h ago"
+        },
+        {
+          "title": "Camarão ao estilo cantonês, chá de bolhas saudável e uma série de outras tendências estão fazendo sucesso nas redes sociais.",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdkozOVctWUQ4TFVHeU9fSVVCRjRSelpsc1hWd3NPT01RS2tSM1hPSGZqd0VtejMtWW9kcTJSTGpMbmRzeHB5M2dGMHFQOG5OdEdjWkgwV3RhZ09TRklZX3dVS2ZkNE5HX1FjdWRRTWxMaXUtc1JVUlcwQWtRZE1WajQ2OVBaalN3Y1pjZ0tTNC1ReUNsRWZiaU1pdHN3WHFZeEdNLQ?oc=5",
+          "source": "Vietnam.vn",
+          "thumbnail": "",
+          "meta": "20h ago"
+        },
+        {
+          "title": "Zé Vaqueiro chama Nando Reis para a ‘trend do perfume’: ‘Agora zerei a trend’",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeWhWc3dDOFYyRURzN3BNcFRwOWJqOHZTaVM0TXA2QWFRaW5DazdNUVhYNUs5bXVuUTFDX2c0aW1WdWNKZWZvbzV3WFVET002bF9YRkRLSzk5aEFBV1lpMHhWd015N29LaWJUVHdUaFpyOXBkZ2pnSXc3VEl5cEY4U0RWLTliYWt0ZkQwZDNJTjdUQXhmemdDcVI4cWhGTEI0dGJVaWxWbnBTbF9ITFhFWnJwZlpZcVl1?oc=5",
+          "source": "Alô Alô Bahia",
+          "thumbnail": "",
+          "meta": "22h ago"
+        },
+        {
+          "title": "Por que todo mundo está postando fotos de 10 anos atrás? A psicologia por trás da nostalgia de 2016",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeUtXREtRbE5od0E4d0JlX2V2Z0RncHo4cjlOenZEVU12RUgtbXkxM1c4dDZSTHFlMkdoRWd3Zmt3VkxySmI4Nng1TGNnVm9xcFJ3NzVsVklFZ2Z2X01GakJubnloQmdIb0VnakE0MWtIaUEyS0hvUVRoWnR6S0lzYnk5SnlwNEo1TUlWWGRaZGYwTmZzYkJ6SThFdWRwLVU4c3c2V2Q1dlVyeWFQN3l6M0dDMnZVU2t2dXBoc1dIZ1RaTEZkREtMcVZFQnVOMmVNZkZB?oc=5",
+          "source": "Site da Serra",
+          "thumbnail": "",
+          "meta": "1d ago"
+        },
+        {
+          "title": "Previsão de preço da Dogecoin (DOGE) 2026 2027 2028 - 2040",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcG82Mi1KOUkzZ3ROemplLTVYZjVjTFpkQlVwR0IzeVMtNlNxeVoyQ2xFbkltRHJEemJ2MjVtQ2l5QnhqUGZ2SmRZS0ZSWXBMamwzWnZTU0tleG02dGhtdEpjd0RqY0UwSFpRSU15ZlBHRVJnS2tRUGJnUWhvdk85RVp2VEMyUUZROHFpYTltZlgzMTFtQ1h1TDV0VlRmY3c?oc=5",
+          "source": "Changelly",
+          "thumbnail": "",
+          "meta": "1d ago"
+        },
+        {
+          "title": "União Europeia multa TikTok em US$ 2 bilhões por design viciante e rolagem infinita",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSTE1UmZPd1hkRzMydEpQdHpTQjE0SVRtQzlGLURoeS1vUU5LUjJ5ekRyQ3dZR0xxalVKdHBKT08zSXh4dGpTTDZ1MTVoaVZQQkpxeXJQcmE4MzhoYWprbjV6emNrenltUGtJNkwtdTAtS0p1dmJua0FzVm1wX3hhMHJiSDk4czh3V1JSbTMzYUl5Q1pUbDMtZ1F1aGdqa3pCV2RZZW5ja3RRdFQ0bldxeDNwV2FPd1V0ODNnekt2WdIBxAFBVV95cUxNMUNnbHpSV2hCOEFOSFFIeGFyMU1qVUIwWEIwRXBDWWdpYXk5YmM2dmlKbFd5MUFVenM1cUtfQndZN0IwYVVXM0RtRE1uVjMyMHktdERRZTV6LW5FaG9pRzlBWWt2T0o3S2w0QXY2UXNHbkdTdWlYQ1Y1NWxDdS1oMEl1Y2RlVXJXelREaDAwRF8zZngta3ZpUURKX0tUZllTMkIzaGNhSW03SEhPeUZCSXd5QWlTRVhjclowMzljT3RndXR5?oc=5",
+          "source": "Portal Leo Dias",
+          "thumbnail": "",
+          "meta": "1d ago"
+        },
+        {
+          "title": "Nattan ignora roteiro de Rafa Kalimann e transforma trend em caos",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaV9FYm9xbDdrWEZVNV90NWJXR2VOV3BrNVdXblM3R3dEWW1JRWJDUW03c09sSEtaMFZDZTZiZmxySEtWZHdUWnJ0aHREWl9uWVpuZ1lGbVBnWjVLWUEtVHlFZDNMV0t6cVZPc093WVJiVGJaQVlzRHZRU0w4U0gtVzY1eGotaXBadVFuYkN3bkpoNlpPbmZkODhQekxfSU0?oc=5",
+          "source": "OFuxico",
+          "thumbnail": "",
+          "meta": "2d ago"
+        },
+        {
+          "title": "A obsessão coletiva com Palm Hearts começa no TikTok - nss g",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZ3JlUVk4VDR0T0RoU1cwRm9BSlJHV0dOYi1PVVc3clBaQ05hd19qMFNiT3lqV0VpSUNHc2xWc1pOUTU2dEhyNWNqNDdJQUdCcVk4aWdlZGsxdHVyc0VHdGZxWFhTQWM5QnZfZUkwQUJNTWRwN2U4TkVab0NvbUZPMmEyNTI5T2pKdUlUb1RVN3k2SkVLdTJhZThLOEVXSEFrSGgyVG1WYTZoUQ?oc=5",
+          "source": "nss g-club",
+          "thumbnail": "",
+          "meta": "2d ago"
+        },
+        {
+          "title": "TRENDS 2027 reúne os principais relatórios de tendência do Brasil e do mundo em um só lugar",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMlY1VnQ5SUROWUp0bDYwSzhiRjVKMTFnM0pEaU9xeG9NTXpDR2lDTVhnWGNjS21pQ3BWVXBXUGtrWU15MTE2cERoeWliWnlDQ2R4VHUzQk9mRWs0NnR3R3huM1h2Sk9KS0RiaXZISmtLY1ZfSXJJajNyS0k2a1RvQWFSel8tTkR3bXlmR0JHV3BOcVU0T1BlbnVrblptWXBZcmpfcXUxS21qRFA0Y2R3TFg0UkVGTWoxemN3SUVvdGxBbjEyYWI2eTFITHRCblU?oc=5",
+          "source": "Acontecendo Aqui",
+          "thumbnail": "",
+          "meta": "3d ago"
+        },
+        {
+          "title": "TokioDK revela seu nome de batismo e origem do nome artístico",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9lSlFvRW1sMHN1MXZKRE9yZlZ0ZDBxNzVwTWlzU1VYdldEZXZOeW5xT0pMR213VG5JRDF0N2pPTUlOcFQxX1h4anlJSTdEUEx2Q3E4eUM5cTJGQVAwaHA1WGh0YlF6cmdQU3lOejk4VQ?oc=5",
+          "source": "Rap Mais",
+          "thumbnail": "",
+          "meta": "3d ago"
+        },
+        {
+          "title": "my man #thebody #elisezakaria #saraboustany #elisezakariaedit #edit el... | Sara Boustany The Body Series | TikTok",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBWMzZTSHNRMTdnVHh4a3ZQN29yRThVV2draFpWdThBTE9kTlVnd3EwSnkwMnFlR2d3LWZN?oc=5",
+          "source": "Howl.Link",
+          "thumbnail": "",
+          "meta": "4d ago"
+        },
+        {
+          "title": "Por que os influenciadores estão apostando em ‘desinfluenciar’ os seguidores?",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSVZJdl84OXB6VkVPc1M5TXlhWks4Z016Vm8zUHhudlhCZGhyZXVYUDFUSkdsTXRmeERWb2xmUlA1akhfZmxsaHpyNDhoNExmVEZOOFFfbndwcGVFN1ZmcVNldndybkh1bVV5WFBUS1VnSVVWZ1l4WjlrRDBDeXZRODRwR1JfWlprOTVaMTJkdWdhZzdpbHFQZWluN0lJQlVnMUp0ZVRBN0dDb0JvMnlMaV9lNzgxZFY0UGhn?oc=5",
+          "source": "Capricho",
+          "thumbnail": "",
+          "meta": "4d ago"
+        },
+        {
+          "title": "Sertanejo: como são construídos os hits do gênero em 2026",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1RVE5qT1V3N25ZUTVMNlV2X2J3bGQ0bEhyaHJsSXV1ZzJUekdFdE1ydWF5Ny11WDNPN01PbFRxcUFyZEd6TFVtWGRJM1RteDFaWGIzMjVRSFhmX1NBRTNiZW9FLUg2R3ppbjdQRzBvTi14a1NZM2c?oc=5",
+          "source": "Billboard Brasil",
+          "thumbnail": "",
+          "meta": "4d ago"
+        },
+        {
+          "title": "Fazer o seu cão modelar a sua roupa é o novo hack da Vinted para vender mais - nss g",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSmE4eGs5OEsxdGpxYlZSdW9yT0d6MlZwbVlKem55aFNhY2t5SzBlT2lOQUpScGVNaklvSVc1RTMxQVh3Z1V3T09nOXdYZDRUQkMzYkNyYUtHTnFFdEV1elB0VHNOeWsyc2J6NlFta3RpOVlSUmhSQ0xTRUFRU0ZxMnlnSkxSWEpsVktySzZDSGhlcDMtcVZleFkyR084Yi1Bc2NXTlRiMllDY1FfaS13UEtQSC1jeHBuQ1E?oc=5",
+          "source": "nss g-club",
+          "thumbnail": "",
+          "meta": "5d ago"
+        },
+        {
+          "title": "TOKIODK recebe dois discos de ouro e passa de 100 milhões de plays no Spotify",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOU21OcnJLdGRSM19JLXJIbFhQTWNreDNNV3E4a296UWliRmJsR2R0TXVDaGlGUGpDYkdoUUtub0I4S0ZnRl8tdVR5dGRYQXF2Z09vRGpzak1tYnhBeUlOdTB4bVZ1REFLc29OTUltQWpSTnRVNVAtcjZTX0xIalREZ3NYR3BjNl9VQVE?oc=5",
+          "source": "Rap Mídia",
+          "thumbnail": "",
+          "meta": "5d ago"
+        }
+      ]
     },
     {
       "key": "reels_formats",
       "label": "Formatos de Reels em alta",
-      "items": []
+      "items": [
+        {
+          "title": "Luciana Gimenez faz cartinha de Natal e pede novo amor: \"Homem à moda antiga\"",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZkNZUVVXOGtKN25ONkJUMldrcVBxN0c2ZHAyNUx6ZnNHRU1XTjgwVlpIMjhYWmVoOThGV3pzeFZab0tUU0tWVGF6Mnd6VFRyNlpLZGFkNlRFQmFWWE1sNlo0QVloci1jaXRpVkhRWlgzMEhHSGlmck10NGJWYUk2YTN2WTN6QzgwSGxSYUlKSjd6bWFtWURkZzd5ODlVVDdEWGEyUVA4MVh5WmczWXBBTFFaQzBtcENjZXdIeXJuMVZaZjViRWFGNDFMQ3FCUdIB0wFBVV95cUxOTV8yTW91dVBVVTU5LUtuRHBsUmF1eV9FNWJscGNFMFBHRmItNGg1OGJnUE5DbGlScjBtYUlPeUxCVWp1WFNtWGNTN0RsYWFpMjlHTW1LTzNtRWk1VkRWOTk1WjV3bHJhdEI2TW5DU0w4R0dRTmtTbTRQdTczUnBKeGRNRmNtc21KN2JrSnN1azQ4VVRickFPOGJlVEV6TTNxd3dfLVBLZFZ6V1NjUUNXekgyQWNmckpkcndiVFN1anpfdFhlX2JDcFRqdUc4UVVpaXFF?oc=5",
+          "source": "NaTelinha",
+          "thumbnail": "",
+          "meta": "1h ago"
+        },
+        {
+          "title": "NÃO ADIANTA! SITUAÇÕES DE JEFTÉ E JORGINHO SÃO TOTALMENTE DIFERENTES! REMÉDIO FOI EXPLICADO CORRETAMENTE! Acesse o nosso site: paparazzorubronegro.com.br",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TYkNLQzBpUlpleWdnUmZhT3BkU1hybzlYWTdtTmxtYWRrZnpXTUl2Ti1tdlQ5Yl90NjNRcHhYeVM1b19UcE1NZ3JyWFo3RUFPMDhoS3Rn?oc=5",
+          "source": "Instagram",
+          "thumbnail": "",
+          "meta": "2h ago"
+        },
+        {
+          "title": "Nando Reis entra na onda de Zé Vaqueiro e grava trend do perfume | Diário do Grande ABC - Notícias e informações",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbzJWcFltUEVHX2dQLTZ3VjdXcl84UF9COHZJSjdkX0ZaN1hnNzdXTDljXzNIa2xsZEpnX2lsaWkwVVc3eFp5UVJ2VXA3Vm9IQldpRUxIOXVwZ01ESVNwRURxNnFXSTlYSGUyVE1aVkZtQ0JSMFFtcVh5ZkEta0J6bXluR2drc05NemVkV2xXREVQbVZfMFJRcmJCVFRSQ3BudE5hNDBGVEc?oc=5",
+          "source": "Diário do Grande ABC",
+          "thumbnail": "",
+          "meta": "8h ago"
+        },
+        {
+          "title": "Cada sprayada de perfume é um #Flash! Poucos dias depois de revelar que é fã de Zé Vaqueiro, Nando Reis se encontrou com o cantor pernambucano em Fortaleza (CE). E é claro que os dois aproveitaram para fazer a trend do perfume! A gente nem sabia",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qcG00ZGUyR0NQMExJS0NKQ3MxNzhtUTV5My1ZWnhwZUR2UlpJSEh5TjNBZk81c3dmRkZGMnVZWVplRmhkN3lXQmVsdTFUb0NMb3E1eWFR?oc=5",
+          "source": "Instagram",
+          "thumbnail": "",
+          "meta": "9h ago"
+        },
+        {
+          "title": "zeara",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5fS1BseTIzeDFxdGY2aldjNmlWS1NtUUxUTUFHVGlLTVZ0bHZEVU04R0ZWR3p4cU5KMURz?oc=5",
+          "source": "Howl.link",
+          "thumbnail": "",
+          "meta": "11h ago"
+        },
+        {
+          "title": "ESSE TEM FOME DE TÍTULO! VEJA AS PRIMEIRAS PALAVRAS DE JOAQUÍN PAPA COMO TÉCNICO DO FLAMENGO! Remix de @flamengo",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fRzJiZXJMUGVJVGoyV2JkdUJIcTRQZEFxc0NOREwzakh0UUZJTl9pb2NkSUhuaFgzalIyajdKd0xNUVhhNzcyNVhJMy03QnVRd1p6SFNn?oc=5",
+          "source": "Instagram",
+          "thumbnail": "",
+          "meta": "22h ago"
+        },
+        {
+          "title": "Zé Vaqueiro chama Nando Reis para a ‘trend do perfume’: ‘Agora zerei a trend’",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeWhWc3dDOFYyRURzN3BNcFRwOWJqOHZTaVM0TXA2QWFRaW5DazdNUVhYNUs5bXVuUTFDX2c0aW1WdWNKZWZvbzV3WFVET002bF9YRkRLSzk5aEFBV1lpMHhWd015N29LaWJUVHdUaFpyOXBkZ2pnSXc3VEl5cEY4U0RWLTliYWt0ZkQwZDNJTjdUQXhmemdDcVI4cWhGTEI0dGJVaWxWbnBTbF9ITFhFWnJwZlpZcVl1?oc=5",
+          "source": "Alô Alô Bahia",
+          "thumbnail": "",
+          "meta": "22h ago"
+        },
+        {
+          "title": "Por que todo mundo está postando fotos de 10 anos atrás? A psicologia por trás da nostalgia de 2016",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeUtXREtRbE5od0E4d0JlX2V2Z0RncHo4cjlOenZEVU12RUgtbXkxM1c4dDZSTHFlMkdoRWd3Zmt3VkxySmI4Nng1TGNnVm9xcFJ3NzVsVklFZ2Z2X01GakJubnloQmdIb0VnakE0MWtIaUEyS0hvUVRoWnR6S0lzYnk5SnlwNEo1TUlWWGRaZGYwTmZzYkJ6SThFdWRwLVU4c3c2V2Q1dlVyeWFQN3l6M0dDMnZVU2t2dXBoc1dIZ1RaTEZkREtMcVZFQnVOMmVNZkZB?oc=5",
+          "source": "Site da Serra",
+          "thumbnail": "",
+          "meta": "1d ago"
+        },
+        {
+          "title": "Instagram tem palavras proibidas que reduzem alcance? CEO responde",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZzkwX25OU3djeDZJeHZIdUV4X183eVZ6Tm50X21VXzVTRGNwV3lFU3BlOHpqSGd2cXdLU0NBdmxiTzhaYmhiaFpKNzZZOThzWUE1ZFdCRHBGa1J0V1Q3RmV1N1ZZOEhRdEdicXlaZUNIbmhXOFFJSG1CNS1BOE0zOUpVVGVlMnoxNWx2VTBlT3lxUVJQVjZleHlncy1zWkJ0ZjlMSUNzc3FHZU1yaVNvTGJQSWF2dTdCSXBrQUlqLXPSAc8BQVVfeXFMTmtsQnZOZ0lxZ2s1ZzNqc2pNRmw2RVI0cHl3ZEUydURUY1AtZERsbXYyNDBmMFVPbEU1ckJmamN6dlEyRllXdENaWEV6bFlLZl9nb2lqdEFFWWx5U0V1aE9FYldhY21YRXlQa3IxWmNGcFYwUnA3cExCN0FFS2ozakhwMmszQ2Q3djl4ZFJKSTYxQURQeV84Sm5xNVZJdzB4b20tNHAxSW5YMTBXaUQwbmxhY1FCQjJLR3lpdmhiLXIwb3UtTWZnd0Y0dHJWclhJ?oc=5",
+          "source": "TechTudo",
+          "thumbnail": "",
+          "meta": "1d ago"
+        },
+        {
+          "title": "REVELAÇÃO SOBRE CONTRATAÇÃO DE FILIPE LUÍS E ENCONTRO INUSITADO COM JARDIM!",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1Y2JpbjktbGlnVHphUUhVazZDSlJzTGluTTJVbVhhS1ZVYjQ2WkV4b3ZWR2FITTh1RXpoYXVEUXVxQ2w2RzhDdi1wc3p0dzhmekFwWVJ3?oc=5",
+          "source": "Instagram",
+          "thumbnail": "",
+          "meta": "1d ago"
+        },
+        {
+          "title": "O ministro do Trabalho e Emprego, Luiz Marinho, explicou as mudanças previstas na proposta de redução da jornada de trabalho e os impactos para as diferentes categorias profissionais. Segundo ele, a jornada máxima semanal deverá passar de 44 para 4",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE51TXZ5TzY2UzIxTGZBTWhuUjZncmlJeFVxaWppWlAtUFFaQUtHVmxnbllJaHhkd2NKQmpWN0steDBMTmpDQU91LXRieXFJckd4d251eTln?oc=5",
+          "source": "Instagram",
+          "thumbnail": "",
+          "meta": "1d ago"
+        },
+        {
+          "title": "É hit! 🎶 Ana Liz e Ana Castela gravaram o videoclipe de #SaudadeEterna, na madrugada desta sexta-feira (18), e você confere um trecho dos bastidores, com exclusividade, aqui no Hugo Gloss. O encontro aconteceu em Londrina, no Paraná, e o clipe será",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1FbzR6WUlJRnd5dlpLUk5kMXNOYVJ3bkV2cUZnVjhJWXJMcENpNFFVSHVMQ2RWN0FiS3hTd202RjJHWlpvWEkwQlN2S0loM2p1TkZvVDNn?oc=5",
+          "source": "Instagram",
+          "thumbnail": "",
+          "meta": "1d ago"
+        },
+        {
+          "title": "Jade Picon prende salto no ralo e brinca que lançou 'nova tendência'",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTThHYWdBM1ZXVVg0RThuQWVHVUVNczUwNlV4c3hmdkVVMUNySFlod1ZYZTRSMWVvVHJfVXprTC1abmNjS19ObVotWXBnRVVGQmF3dWU5MEpRRXBhM3lvSUhaOGI3MWZFQmUwdWFHZGw0ejN4RGM1N01nMVpUakd2Vng1VjFMQXpaMzJKcTg4YXdMcGU3QjVfdm9ybUgwNl9vTWcwV3EtX0F3anl4SV8yemlCWUE3YWhOOHdNOEc3bUp3SlXSAcgBQVVfeXFMUDBUN3JNVC1NLWNVOXoyUENmemNqQmMwYU5BMUU3TkdkTDZTVG8wODdLc2NFZVY4MG1SYzIxMFBGeEh5Vm8wd1JyN0paVnJ1dHVMeDhDVEsxZ3IzVmxwUjd1QURuMlI2aUFZTW5EUDROYjdJY3AwcDlNbHZCTTZhWmFwbVFSN21oZ2VsVHM0bU1IcUhReWpwY0lQX2g4TGIwa2JDRVJXbVFHSG9XclJTVkUxbkUwSXVhaVdWdG0yWVY4UTl0enhRRS0?oc=5",
+          "source": "NaTelinha",
+          "thumbnail": "",
+          "meta": "1d ago"
+        },
+        {
+          "title": "Rafael Portugal faz trend com a filha e surpreende web: 'Como assim pai?'",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbU5mY1FFX3RVMkRSQk9paFhvRUJ5c0dSblgzYmIxdmd2T0VWNTVDZFIxcEtEeWlRck9PTkkwblNTOE82Nl95WXY5b0k3SHFhNTFPbkFmbEg0aVZqRFB4cUhqYjZPLU91T295RWxjNmkzTmdMc2NZc3B2ZWNabW9NRXNvOF9uVWlseGtJQ0ZGbTlYcVRSaFBwT2MxZHEyTnpWUDZfdmJaTGJhTmx1WXJvRERWRFJiRy1Xb2xiLUNyMTM2OU9OTGfSAdQBQVVfeXFMTkVCbktReFA0dkhFY0wtODQyMjFuU3VKNXMyQmVWLWZCSklmeWF1U1F0cHZkSzh4cEJYU2pKa3Y5aFI0NzdNNzJONFM3bGY1WWNfdFp3T2huTnlrcmhXTTYwSFdMa1VpaEdnYUV3bTUwbHhFMUdibkdXZ25xaVBxSkJlaTYwSUdHREV4UmdMMURYamZfdjNoVFNfOWpqYUY1dDk0OFFPOUdTTzBrc1daSE9WNC1DVURyOVA0MWFzYVFHd2tqMTVDVmpVTFFhbzRzZUQ0UWg?oc=5",
+          "source": "Gshow",
+          "thumbnail": "",
+          "meta": "1d ago"
+        },
+        {
+          "title": "Justin Bieber mostra árvore de Natal 'basiquinha' e viraliza: 'Tá duro, dorme'",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdzR0WVBoVzdZeFROa3JTY1Z4Z05TU0tjQzhrNy1fMW8yVVhZOWp4Y0dvYkprZGljZGJhUFNpVFU5NkhrQ19tVzdCdWlGUExFRjNranR0NHJkTWZaT1Vjb0huZDBXOEpDWHZ2UEEwRGs1UmVkUWd3bE5TSVBIWktaUXlFaVZJbWdPZDVCeEZyZmNoTFg2cXp1THZuV3hnalBUc2IyRVJaOGtVMi1EZVpJbEZQZjN1OUlfdmJuT2V0dXJpN24wblU2OG9BaGE0S0tXNDVGdzdR0gHkAUFVX3lxTE5EQ0tQUFRYd05rSEJKaklaY2ZmdHNrem4wdjVXbEFYeWd0R29mZ0dWYm9IbXBSd21ndzBlMldtenk3dVJhVklYcF9GY242RUhWTDcwcndCcnJaUWZDblo0TnpkVnpjc2VCSkRDM19udEo0MmlDVFR6WE5scmM3Mjc1R25VVmItN0pjOWZZX0pHT19TSW1uM3JkcVBPOVBMUldOMmFRc0Q3YjQ4bmVwNS1UWXNkb2tLM0RCVWp5QkEtandIcFVfaVpQR2U2VFJYalJ0cVdpUUpCcjJia25Ib09seDExVA?oc=5",
+          "source": "Globo",
+          "thumbnail": "",
+          "meta": "1d ago"
+        },
+        {
+          "title": "Gretchen expõe o que não aceitaria em um casamento em trend com a filha",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObnFJQlM1MV92TzN3NDBKS1J0cWN4S3RVSmU2eU4xakdPMFAxOUVKU1dWSk1JNHlHcFIwTVREY1FvRW9nNnAyQkhLWlpfN0JKSE5wN1hRbFV0aGMxOFJvYzFVWVk2cERIeDNxRVNKV3paanZKTWpzbHNjSUhrMDRadjVqNlg4RHlvSV9DVkxsZGYtdEppX3ZPQ19wQWVSTG1zalVyaw?oc=5",
+          "source": "UOL",
+          "thumbnail": "",
+          "meta": "1d ago"
+        },
+        {
+          "title": "Como fazer a trend de poses que viralizou no Instagram: veja o passo a passo do Lookbook",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZWpCMU1HTDZRY3huT2IzdHAxQ1MxVkJib3NZX09jckhvbzJ4b3dlcThnQXdlSzNCdkNwckJSc1RtQnphLVhOWjVFaTQ2cERJd00yb3N0QVFfaHhBQnBWNm9iWDZXX05NdWh2bjhlNi1EVG44cjFnaFRQS2Y0VlFlaWNOLWh5UWc1d2czYVR6SmJvajg3VEZSVGh5Y1JOdHkxNm5ZQWZyNDBaUnZ3aHFsM0tYM3FxTmVCVkJvN3RQUEFtR05PUFJfMjNn?oc=5",
+          "source": "Jornal DCI",
+          "thumbnail": "",
+          "meta": "2d ago"
+        },
+        {
+          "title": "Essa fruta tá diferente mesmo! 🤣 Jason Momoa anunciou sua participação no #FallonTonight de uma forma nada tradicional. O astro se juntou ao apresentador Jimmy Fallon e os dois apresentaram uma performance um tanto peculiar da música “Hootie Frutti",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mRGFFRDlWNVpmU25iYnNyeU9uN25ldDVfcWlYSEpaekIwZHA1VE9ZTGo0Vm13a1lpSkxibXJialVMSS0wV0xHT3dMZVJ4NTNKRF9XMlpn?oc=5",
+          "source": "Instagram",
+          "thumbnail": "",
+          "meta": "2d ago"
+        }
+      ]
     },
     {
       "key": "viral_sounds",
       "label": "Músicas e áudios virais",
-      "items": []
+      "items": [
+        {
+          "title": "TikTok · Dr.Rabbia khan",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5CMjVSaGhrWVJzVDNCU0NvLTBvNjNZWWd3ZXoyczhiZXA4ZFVVSndadEZQalRjS2Qzdm1V?oc=5",
+          "source": "Howl.link",
+          "thumbnail": "",
+          "meta": "4h ago"
+        },
+        {
+          "title": "zeara",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5fS1BseTIzeDFxdGY2aldjNmlWS1NtUUxUTUFHVGlLTVZ0bHZEVU04R0ZWR3p4cU5KMURz?oc=5",
+          "source": "Howl.link",
+          "thumbnail": "",
+          "meta": "11h ago"
+        },
+        {
+          "title": "Áudio raro de Sandy cantando hit da dupla com Junior em secretária eletrônica é resgatado; escute",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxObFZDZWNUeGgwdTQyeGdSM0l5LXlZdnBTd3VZSE5EZFNXWFJ4WXdvY0lBTm0xV1VGZFZkY2VJcW5nMU9JWkFlLTFYa3NQbGljdEw2VEpPUTlDaVZQUmZpNWl3eXlEZXpLUjM0ZDVMbjJxLXJJS2oyTXdMeTExUWxCdDVzNXloamlhWXNCeGxySURkTnVlRExjdlZPWWZkWWxsNkZuRE9ZVkFCOU1sNWVTb2xkYWh5UFZ5TXp6RWU3bWo2dVVvVEM4YTlLTDZtV0dlSENoenhfelBuTlJJQ3p4edIB7wFBVV95cUxOTVplY0FPQzBXY3d3X0lCRnppZXRDRHE0T09vUXFRZ1JFcnRHTmJtdTdES216SWZJWTJNazlnREViUXdfZ2t1TXVuNmhHWjVxYm91UUQ5MTBaeXdiN3lQaEd1NVlRUUI2aWpZUWN0Y3ZEdkR1d1dPVzl6el83ajBsOFEyZzdzaDlMUUpfTmdwclp5TkxvSlF3WVhIYlBfOWxxQ003NzZadVg4c3E1aWhoNll4S2Z2LVVZaWstanNNN0E4bUhaYkpUZzFiMFlSV2JHdGhLekJHWDM0dGs4eXYyNHRPRnlvMmdsWjNfTUJCUQ?oc=5",
+          "source": "Globo",
+          "thumbnail": "",
+          "meta": "1d ago"
+        },
+        {
+          "title": "Quem é Ana Liz, pernambucana do hit “Saudade Eterna” que virou fenômeno até na gringa",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTDVjT0x5empyQW9YX1VKakQtWTJ0X0llSFFjZHI3OXpySXZXN21tQmVmWERMaHBmZEEwZmJhNEptbV9kcEM1ZmxWQVR6M3d0WVJvVl9ZOE1WT3VDVHA0UFNVNXBOckRiRVJuVjN0SWEwT0dPajYxbW9RM05WV3phaFl1cjMxZnRVOHF0MXNreEhQeGdTYUdiT3J3dzRld0tiLW9EQUxqY2kxN3FOWmJUb3NCcHVzc053X05ITzFPQdIBxAFBVV95cUxNa2JjZzRJME50V3ZLRVNaNW1hb3ZwWV9DRHVOSzM4WkFHOFQ0Sms5R0NLSmdxZWt4ek96aGpheDZ0LUtCckFRa1ZlMkU1SjhNOTByYXhlUjVDNk1pV3o5S3Q0X05SMGV1NFhrMnpZSGFaZndfTV9yeGJQS1VSSlN2U3BhRld6WkUxOXkyYUlqRUNGWTJ3bnpMWW1CWWtlRWlNSUdKN2xET3lGNHRLTmtqSG54V3FVbDlTNzRZSFdFb0plV0hJ?oc=5",
+          "source": "Portal Leo Dias",
+          "thumbnail": "",
+          "meta": "1d ago"
+        },
+        {
+          "title": "Gessyk revela origem do áudio de Bate Coxa, de Pedro Sampaio",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRXcySXJ4MFFGOVF1VXg4cTZWR18xLWl3UjQwZTdNcTdJVFM4UGV4U1ItSmk0WnhZOVZzLU82RmNySkh6Tmw4TzdIRmcxcXdZWkhRdXBFZ1JsU1lPLTFKX3EwT2hNS25mWkswcmNfdWlTVThMSWs2RmRId0tQaHNiWmoydWJwTHdGbHY0SEh1TDljUFN6TXViVHBJWXlvckVhejZOeWo3TjEyc1VUZDZsbzhGeTdKTE5sajBXdjhRMDRGa0k5bVNXdDFBSlBMcENKR1dZQ2dwaw?oc=5",
+          "source": "Estado do Pará Online",
+          "thumbnail": "",
+          "meta": "1d ago"
+        },
+        {
+          "title": "“Gente, sor-ve-te de flo-cos!”: como uma receita sem forno da Gretchen virou patrimônio oficial do Natal brasileiro",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPS3hvei1pN2NqUWJuS0MwWTUtRVVfNDNzUGloY2ZyVFQ0R0diUlFmRExHdTctZEg3dWlGSUxwRHpiNnVwTmhfeXNpZTRPYmZTWEdVSGJsRDhYOE5ZUGh0ZHhrc1YwejRBV080N0ZyX2xvUWNHUzZhZnFqT0V6bHBpY1JPVVJpdHQ2SU5raHU4QUZFT2ZzUnlmRTN6c0xCSVF1UHlDWkllcVNCekFjY2tCanF2OWJwYi1uQ1Zyd0RKM0ZfMDhhVGRET0N5TlVoR3VpNXVTcEhoYzN0UQ?oc=5",
+          "source": "Vox 90 FM",
+          "thumbnail": "",
+          "meta": "1d ago"
+        },
+        {
+          "title": "Por que a música número um do Spotify pode não ser a número um do Brasil",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNd25XRkdvU1JLNHV2N3Mtc1dtRWowV3hPaHVSWUg0aDJXal9fRC1ZOG9JLVVUV1pMWkpGVTBYY1FmWWU2U1JtNDJTejJXSmZ0SEc1OWJ5SFhnSjAwcWRwNjdSVjd3cTE0UW5ManB4SFZVMkUwamdMRHdqR205aV93MVR1eHRidnp4a3B3aEpnbElfREZoY0Y1WHVfbnZHQ1RrRjdjeDNQcVVwb1ZyN0FIRFZvNGNMN09hdEpsdVFGUHg?oc=5",
+          "source": "Diario de Cuiabá",
+          "thumbnail": "",
+          "meta": "1d ago"
+        },
+        {
+          "title": "som original - Canal Music 🎶💖",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1pSlJZajJCLURDdkw2ZWZXVzNWUnNVQVVxUlBQWm00THlIejRpbU9FTlBnV3FZai0zcGRB?oc=5",
+          "source": "Howl.Link",
+          "thumbnail": "",
+          "meta": "2d ago"
+        },
+        {
+          "title": "Camilly Victória é indicada a prêmio nacional de música",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNczMwUlBVX3FsOTVfeU1sSlhUbVE3d25LM0IteVM1aXQyOHFfWTFuSVFNZnF0bkMxUTB6Z1gtR29NVEF6NElqT0RJbExHdmsxMnlaYWFjSjQ3bm50WWNSNEoyZGZfMEt5eFBWNGs3WkViOGZ6OFl4bk9Ia29pRnhUSmNCQThGN29aNXo1bHZpN1JrUjJhQUFPZFN3SjV1cEFkREpVU2owMmNsRHlMNFFN?oc=5",
+          "source": "Correio do Povo Penedo",
+          "thumbnail": "",
+          "meta": "2d ago"
+        },
+        {
+          "title": "TikTok fined €1.91 billion by EU, what must change",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOX2d5dWNPTDF6eDBfanR3Z29QazNKUVJNYllsTTNoQTFxcWxTaURFLU5lcVhsYWlYMV96eERCMkd0Y3BNR0hOTDRHUEl0eXhuSVR6U21ZRGluQ2NvTXE5cVg0OTNWVXVKU1BZeHhUcF83UDJZSUVVWHFUazJMRkw0cQ?oc=5",
+          "source": "Meteora Web",
+          "thumbnail": "",
+          "meta": "2d ago"
+        },
+        {
+          "title": "“Resenha dos Amigos”: projeto mistura arrocha, funknejo e forró vira fenômeno na web",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFRVWHpqRUJyaGZKTnIxVE5CX01oa1c2SkttR1BzYVh3QUk1aTNiYTBKYnlOTVRlN3ROb1haeldNZVFVVUExNWI1ckc2aHlINzJIR0NWd1gzcFBtMG9rOUVmd2RlZVNKZk5MZmpmLUZlWWNUQ3p0QzYzV21nbkhmaDFsaDdhWjRnVWRNektuY3h4c2FENnZrc2RyQXFoZVFOSnpIMzlNdmREbzZnUWlNYWx1WdIBuAFBVV95cUxOOUNLazRXM1dDT19DUV80MDZ4NnR5dnZHWDg4VUpSdXEtOFhuTXZSMzlkR3gzV1ZzSjZ6VjJYQlBZOFlWSGttOTk4QzU1Nm5RWEY5c0ZTcjAzNHpBdW9IOWpMbXRDWGtsSHpnTHFiUXVabXNxdDVJYjR1ZDF1Wk1YaGN0UnZySUxDRzFNY2pYUXJ5OW9yS2o5Q1lFaF9jRmttUEpwY2EtY3ktSlNlc1FkR09OMm9jWnYt?oc=5",
+          "source": "Portal Leo Dias",
+          "thumbnail": "",
+          "meta": "2d ago"
+        },
+        {
+          "title": "Com sample de Fergie, Jack Harlow estreia no topo do Spotify Global",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOWJ1NnE3MXVmbjBzaU5sb3B5UF8wbUU1Nm5UWGtXQ3N5ZVlJODBCd0szcXdNQlNCSXNmempyRFZpb095b1NoYzdFR2pLWnZXOTBlNk92Q1dqNXEtbm8yeWowNjBDMGpKVE03R0hqWkdRbWljaWJVYUxhVjk5eVpnQ3I4WlBwRWhaeG9mSlJVUVliQ0g0aERrS3B2N2dsOGtIVzJ2dEVNeWc?oc=5",
+          "source": "OFuxico",
+          "thumbnail": "",
+          "meta": "2d ago"
+        },
+        {
+          "title": "Don't Cry Guns N' Roses: curiosidades e história do clássico | TikTok",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9oeE5CRE1SbG1Hakc3Q3lRUXg0OS13bllIZXJCUE9tbTVTRERoMlhvOVFReGhNeFZJS1Fv?oc=5",
+          "source": "Howl.link",
+          "thumbnail": "",
+          "meta": "2d ago"
+        },
+        {
+          "title": "Joe Jonas diverte fãs brasileiros ao postar vídeo com música viral do ‘Resenha dos Amigos 2.0’",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSjVBQkFpZmVsZEpzaWJXUjRVeEh4SEdqOVRvQy16bkR6Q1FSakhMNUx2SldVRGNoVWJxczZfUzd1RHMyZE9hbEhRWVBhOUNMOVRhVUUtR0lZaXo1cVh4QXRBR2dfSVhhSG5DaTE2YlNyOUhyc040WXoxTU94RmN6TndKd0hUeXRpT1dTWjVGZzZqR1pRSktPb1hrNHltR1NNSFREN0wtRU1sdXlSY21hV0pmbGtBRDRVZHpveUEyV3o?oc=5",
+          "source": "Dia a Dia Notícia",
+          "thumbnail": "",
+          "meta": "2d ago"
+        },
+        {
+          "title": "Como o TikTok ajudou a transformar o agrofunk em fenômeno",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOODBYX2ZOS2tMdzhycjA3NFRwV2czNVZ2d1RIOGxiOXp2Wm5za1BWXzkxYTIwellPc2pBVXVfaDNRM080S1E1T2QteVlFdGNwTkh1Q0VVQzlkRnRIMmRuQ3BmZlh0VWhzRUs5ZFc3SW5IMlNTV3BudmJzYlhFTk9GMDBTVVVDSkxHTW9uS05Bb1JYTDNGUGd5UkdaTlpEeDFHRFRRUU15T1JyVUprOUk2dFZWbnptSnZfYVNxdV9oT3UzQUVGa0xaQUduNUlDT2lOWmlzQ2F5bWlfTktF?oc=5",
+          "source": "Terra",
+          "thumbnail": "",
+          "meta": "3d ago"
+        },
+        {
+          "title": "TikTok ressuscita um sucesso de Avril Lavigne com 24 anos e transforma-o num fenómeno de milhões",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOThjd3VEOFNWUFE3VEtVN1hYakhCb3VnbFlYRmwybTFoTE5sVlJkUWctZk1OdUdiUVBWYkhhaGVQUFdLcEdMdVRfOGtrRWNKalRCNnR4RnR2aThWT0hrUndqUkROb1NIMkFVUjhVM1dhcmtqVWloYzM4YVdWb2FWbWFrMHNpQldEV0s3alVtMmhtWTNXMUFxRm5JRmxaRzFINWdNcEhMODdGMnAzUExnWmozVHJmSzJSNDMyc1FrVGU?oc=5",
+          "source": "Marketeer",
+          "thumbnail": "",
+          "meta": "3d ago"
+        },
+        {
+          "title": "Uber model da Victoria's Secret que teve filhos com capixaba viraliza cantando hit brasileiro",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZnJnR3hpdnFsa19IbmwxaDQxLXl1c29hR0xNcUo2eG1nSVhaTzNUR3p5S1VYUWYzOGtVSGFMUTU3cVZNOVFadlZTcm5DbU5DSW9FeHNSeGFBXzVMTEdMaHZqWjFwNUktMTlmeVlYS1p5dzljaldsMjBKQkV5dGh5NS1fUXVhWlI0YlFZazMyV2gwLW9zcHFGalJadFQzd0JlZm13TFlTVmhtbENtMl9RYXhKUldTeE41RXZpeWg3bERJRmx4V0xVZXZtTXdwOGVNNENZYkhjRHA?oc=5",
+          "source": "Folha Vitória",
+          "thumbnail": "",
+          "meta": "3d ago"
+        },
+        {
+          "title": "EJ Jones está reinterpretando a música soul para a Geração Z, um sucesso viral de cada vez",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWHhNUllIVDg5ZktmOUhWWnBWWUFKVWtBTTczRmdZdFNSZ2dnUk5jSVQ4ZVVQZW1kcnlSSThOMkZ4Q1JSakhoNWhXQWdLaHhzQlJYbHpKNzVNUWFVVTZSRG5FeVZjVGVZWkpVMkZ1ZXlxaHNqNVhlMm9pY29UNjFqLVN0WVdKQTNsZDJqZnJsMmR6eGItcV9nazYzcFhvc1dIVVRidWpyZHJwMmxpSjN0dVFWQW9Qbm45N3drV3kyTTV1Ums?oc=5",
+          "source": "Rolling Stone Brasil",
+          "thumbnail": "",
+          "meta": "3d ago"
+        }
+      ]
     }
   ],
   "_notes": [
     {
       "key": "tiktok_formats",
-      "count": 0
+      "count": 16
     },
     {
       "key": "reels_formats",
-      "count": 0
+      "count": 18
     },
     {
       "key": "viral_sounds",
-      "count": 0
+      "count": 18
     },
     {
       "key": "creator_chatter",
